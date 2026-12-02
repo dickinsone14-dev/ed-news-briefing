@@ -2,6 +2,127 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-02-morning/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T12:25:00+01:00</news:publication_date>
+      <news:title>Morning Briefing — Wednesday 2 December 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-02-morning/iran-threatens-gulf-oil-exports-trump-no-deal/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T12:25:00+01:00</news:publication_date>
+      <news:title>Iran threatens Gulf oil exports as Trump rules out a deal</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-02-morning/rubio-warns-ukraine-war-metastasising-nato-split/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T12:25:00+01:00</news:publication_date>
+      <news:title>Rubio warns Ukraine war is ‘metastasising’ as Nato splits over shoot-downs</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-02-morning/kharkiv-bus-station-strike-ukraine-mass-drone-attack/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T12:25:00+01:00</news:publication_date>
+      <news:title>Six killed at Kharkiv bus station as Ukraine launches mass drone attack</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-02-morning/pentagon-china-tested-space-weapon-orbit/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T12:25:00+01:00</news:publication_date>
+      <news:title>Pentagon says China has tested a weapon in orbit</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-02-morning/xi-kim-new-consensus-second-day-state-visit/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T12:25:00+01:00</news:publication_date>
+      <news:title>Xi and Kim hail ‘new consensus’ on second day of state visit</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-02-morning/universal-credit-back-online-second-bank-account/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T12:25:00+01:00</news:publication_date>
+      <news:title>Universal Credit back online as minister urges second bank accounts</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-02-morning/badenoch-pauses-tory-candidate-selections/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T12:25:00+01:00</news:publication_date>
+      <news:title>Badenoch halts Tory candidate selections over ‘unfair advantage’ for insiders</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-02-morning/judges-required-warn-juries-rape-myths/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T12:25:00+01:00</news:publication_date>
+      <news:title>Judges to be legally required to warn juries against rape myths</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-02-morning/britain-sanctions-rassvet-russia-starlink-rival/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T12:25:00+01:00</news:publication_date>
+      <news:title>Britain sanctions Rassvet, Russia’s military rival to Starlink</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-02-morning/homeland-joint-command-opens-aldershot/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T12:25:00+01:00</news:publication_date>
+      <news:title>Military opens Homeland Joint Command to counter sabotage and cyber threats</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thedailybrief.co.uk/briefings/2026-12-01-evening/</loc>
     <news:news>
       <news:publication>
