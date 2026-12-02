@@ -2,6 +2,127 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-02-evening/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T17:55:00+01:00</news:publication_date>
+      <news:title>Evening Briefing — Wednesday 2 December 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-02-evening/german-embassy-damaged-eight-killed-kyiv/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T17:55:00+01:00</news:publication_date>
+      <news:title>German embassy damaged as Russian drones kill eight in Kyiv</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-02-evening/rubio-warns-war-spreading-nato-shoot-downs/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T17:55:00+01:00</news:publication_date>
+      <news:title>Rubio warns of a wider war as Berlin resists shoot-down plan</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-02-evening/iran-vows-break-us-naval-blockade/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T17:55:00+01:00</news:publication_date>
+      <news:title>Iran vows to break American blockade as regime braces for protests</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-02-evening/eu-naval-force-boards-shadow-fleet-tanker/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T17:55:00+01:00</news:publication_date>
+      <news:title>EU naval force boards ‘shadow fleet’ tanker in the Arabian Sea</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-02-evening/netanyahu-calls-protests-against-eisenkot-coalition/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T17:55:00+01:00</news:publication_date>
+      <news:title>Netanyahu calls supporters on to the streets as Eisenkot nears power</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-02-evening/badenoch-brands-school-plans-evil-pmqs/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T17:55:00+01:00</news:publication_date>
+      <news:title>Badenoch brands Labour’s school plans ‘evil’ in angry Commons clash</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-02-evening/two-arrested-suspicion-assisting-iran-intelligence/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T17:55:00+01:00</news:publication_date>
+      <news:title>Two arrested on suspicion of assisting Iran’s intelligence service</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-02-evening/rosebank-decision-likely-delayed-until-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T17:55:00+01:00</news:publication_date>
+      <news:title>Rosebank oil field decision likely to slip into 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-02-evening/smart-glasses-banned-from-parliament/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T17:55:00+01:00</news:publication_date>
+      <news:title>Smart glasses to be banned from Parliament on security grounds</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-02-evening/stephens-to-chair-bbc-israel-gaza-coverage-review/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T17:55:00+01:00</news:publication_date>
+      <news:title>Former mandarin to chair review of BBC’s Israel-Gaza coverage</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thedailybrief.co.uk/briefings/2026-12-02-morning/</loc>
     <news:news>
       <news:publication>
@@ -241,127 +362,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T17:56:00+01:00</news:publication_date>
       <news:title>British couple jailed in Iran resume hunger strike, MPs told</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-11-30-evening/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T18:02:00+01:00</news:publication_date>
-      <news:title>Evening Briefing — Monday 30 November 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-11-30-evening/sanchez-resigns-vox-decisive-force/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T18:02:00+01:00</news:publication_date>
-      <news:title>Sánchez quits as Socialist leader as Vox demands ‘decisive’ role</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-11-30-evening/third-tanker-mine-hormuz-opec-stalls/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T18:02:00+01:00</news:publication_date>
-      <news:title>Third tanker hits mine in Hormuz as OPEC+ talks stall</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-11-30-evening/kim-first-state-visit-china-xi/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T18:02:00+01:00</news:publication_date>
-      <news:title>Kim to make first state visit to China at Xi’s invitation</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-11-30-evening/houthis-ceasefire-proposal-oman-saudi/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T18:02:00+01:00</news:publication_date>
-      <news:title>Houthis send ceasefire proposal to Riyadh through Oman</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-11-30-evening/estonia-shuts-russian-border-crossings/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T18:02:00+01:00</news:publication_date>
-      <news:title>Estonia shuts Russian border crossings over sabotage plot</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-11-30-evening/burnham-dwp-hack-ai-enabled-safeguards/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T18:02:00+01:00</news:publication_date>
-      <news:title>Burnham says DWP hack was AI-enabled and demands global safeguards</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-11-30-evening/healey-urges-households-fix-energy-tariffs/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T18:02:00+01:00</news:publication_date>
-      <news:title>Healey to urge millions of households to fix energy tariffs</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-11-30-evening/powell-curriculum-overhaul-gcse-exam-cut/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T18:02:00+01:00</news:publication_date>
-      <news:title>Powell unveils curriculum overhaul and three-hour cut to GCSE exams</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-11-30-evening/ajax-extra-funding-simcock-review/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T18:02:00+01:00</news:publication_date>
-      <news:title>Ajax handed extra £2.2bn as review finds soldiers were ignored</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-11-30-evening/no10-shelves-mandelson-peerage-law/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T18:02:00+01:00</news:publication_date>
-      <news:title>No 10 shelves swift law to strip Mandelson of peerage</news:title>
     </news:news>
   </url>
 </urlset>
