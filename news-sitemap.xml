@@ -2,6 +2,127 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-03-morning/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T11:44:00+01:00</news:publication_date>
+      <news:title>Morning Briefing — Thursday 3 December 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-03-morning/tech-giants-nsa-urge-encryption-upgrade/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T11:44:00+01:00</news:publication_date>
+      <news:title>Tech giants and NSA urge immediate upgrade of internet encryption</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-03-morning/russia-strikes-kyiv-shopping-centre-germany-summons-ambassador/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T11:44:00+01:00</news:publication_date>
+      <news:title>Russia strikes Kyiv shopping centre as Germany summons ambassador</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-03-morning/iran-threatens-gulf-energy-sites-hormuz-clashes/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T11:44:00+01:00</news:publication_date>
+      <news:title>Iran threatens Gulf energy sites as Hormuz clashes intensify</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-03-morning/bennett-mps-defect-eisenkot-coalition-talks/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T11:44:00+01:00</news:publication_date>
+      <news:title>Bennett’s MPs desert him to pursue coalition with Eisenkot</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-03-morning/november-breaches-2c-el-nino-strongest-on-record/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T11:44:00+01:00</news:publication_date>
+      <news:title>November breaches 2C as El Niño is declared strongest on record</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-03-morning/ministers-nobody-ignoring-encryption-warning-badenoch/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T11:44:00+01:00</news:publication_date>
+      <news:title>Ministers insist ‘nobody is ignoring’ encryption warning as Badenoch attacks timetable</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-03-morning/reform-uk-89-per-cent-private-donations/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T11:44:00+01:00</news:publication_date>
+      <news:title>Reform UK took 89 per cent of private political donations</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-03-morning/troubles-bill-clears-lords-tories-withdraw-amendment/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T11:44:00+01:00</news:publication_date>
+      <news:title>Troubles Bill clears Lords hurdle after Tories withdraw delaying amendment</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-03-morning/petrol-record-monthly-fall-november-rac/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T11:44:00+01:00</news:publication_date>
+      <news:title>Petrol records biggest monthly fall as oil stays below $100</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-03-morning/refugee-council-asylum-reviews-cost-near-1bn/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T11:44:00+01:00</news:publication_date>
+      <news:title>Refugee charity puts cost of Mahmood’s asylum reviews near £1bn</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thedailybrief.co.uk/briefings/2026-12-02-evening/</loc>
     <news:news>
       <news:publication>
