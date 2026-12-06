@@ -2,6 +2,127 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-06-morning/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T11:53:00+01:00</news:publication_date>
+      <news:title>Morning Briefing — Sunday 6 December 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-06-morning/israel-kills-hamas-military-chief-sabih/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T11:53:00+01:00</news:publication_date>
+      <news:title>Israel kills Hamas military chief Nafez Sabih in Gaza City strike</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-06-morning/eisenkot-deadline-form-israeli-government/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T11:53:00+01:00</news:publication_date>
+      <news:title>Eisenkot faces midnight deadline to form government and unseat Netanyahu</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-06-morning/iran-five-tankers-ablaze-hormuz-cia-oil-revenue/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T11:53:00+01:00</news:publication_date>
+      <news:title>Iran says five tankers ablaze in Hormuz; CIA predicts oil revenue collapse</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-06-morning/cia-chief-putin-no-peace-before-spring/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T11:53:00+01:00</news:publication_date>
+      <news:title>CIA chief says Putin will not weigh peace before spring</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-06-morning/fort-hood-gunman-hasan-executed-firing-squad/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T11:53:00+01:00</news:publication_date>
+      <news:title>Fort Hood gunman Nidal Hasan executed by US Army firing squad</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-06-morning/bbc-funding-decision-before-christmas-licence-fee/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T11:53:00+01:00</news:publication_date>
+      <news:title>Ministers to settle BBC funding before Christmas as licence-fee backlash grows</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-06-morning/reynolds-rejects-british-law-slow-ai/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T11:53:00+01:00</news:publication_date>
+      <news:title>Reynolds rejects calls for a British law to slow AI development</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-06-morning/two-britons-freed-dubai-after-18-years/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T11:53:00+01:00</news:publication_date>
+      <news:title>Two Britons freed after 18 years in Dubai prison</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-06-morning/two-men-die-channel-three-deaths-two-days/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T11:53:00+01:00</news:publication_date>
+      <news:title>Two men die in Channel, bringing deaths to three in two days</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-06-morning/unions-urge-mps-back-westminster-restoration/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T11:53:00+01:00</news:publication_date>
+      <news:title>Unions urge MPs to back Westminster restoration before Tuesday vote</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thedailybrief.co.uk/briefings/2026-12-05-evening/</loc>
     <news:news>
       <news:publication>
