@@ -1,0 +1,13 @@
+URL: https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol
+CNBC quote service, retrieved 2026-12-07 10:15 GMT
+
+.FTSE | FTSE 100 | last 10,989.35 | change +13.09 | change_pct +0.12% | last_time 2026-12-07T10:00:00.000+0000
+.SPX | S&P 500 Index | last 7,297.07 | change -108.91 | change_pct -1.47% | last_time 2026-12-05
+@LCO.1 | ICE Brent Crude (Feb'27) | last 92.67 | change +1.04 | change_pct +1.13% | last_time 2026-12-07T11:05:02.000+0100
+GBP= | GBP/USD | last 1.2996 | change +0.001 | change_pct +0.08% | last_time 2026-12-07T05:15:00.000-0500
+@GC.1 | Gold COMEX (Feb'27) | last 3,804.50 | change +21.20 | change_pct +0.56% | last_time 2026-12-07T05:05:01.000-0500
+EURGBP= | Euro/UK Pound Sterling FX Cross Rate | last 0.8348 | change +0.0017 | change_pct +0.20% | last_time 2026-12-07T05:15:00.000-0500
+GB10Y-GB | British 10 Year Gilt | last 5.168% | change -0.0157 | change_pct -0.3029% | last_time 2026-12-07T10:15:03.000+0000
+.VIX | CBOE Volatility Index | last 21.88 | change +0.21 | change_pct +0.97% | last_time 2026-12-07T05:15:01.000-0500
+BTC.CM= | Bitcoin/USD Coin Metrics | last 47,949.47 | change +1,244.67 | change_pct +2.66% | last_time 2026-12-07T05:15:01.000-0500
+US10Y | U.S. 10 Year Treasury | last 5.032% | change +0.01 | change_pct +0.1991% | last_time 2026-12-07T05:15:03.000-0500
