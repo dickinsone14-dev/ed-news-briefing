@@ -1,4 +1,4 @@
-const CACHE_NAME = 'daily-brief-v549';
+const CACHE_NAME = 'daily-brief-v550';
 const STATIC_ASSETS = [
   '/',
   '/index.html',
