@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+    <channel>
+        <title><![CDATA[BBC News]]></title>
+        <description><![CDATA[BBC News - UK]]></description>
+        <link>https://www.bbc.co.uk/news/uk</link>
+        <image>
+            <url>https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif</url>
+            <title>BBC News</title>
+            <link>https://www.bbc.co.uk/news/uk</link>
+        </image>
+        <generator>RSS for Node</generator>
+        <lastBuildDate>Thu, 10 Dec 2026 11:55:04 GMT</lastBuildDate>
+        <atom:link href="https://feeds.bbci.co.uk/news/uk/rss.xml" rel="self" type="application/rss+xml"/>
+        <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
+        <language><![CDATA[en-gb]]></language>
+        <ttl>15</ttl>
+        <item>
+            <title><![CDATA[Eritrean nationals blocked from UK after row over migrant returns]]></title>
+            <description><![CDATA[It marks the first time the UK has used a blanket visa suspension against an entire country.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw772ynrdl03o#0</guid>
+            <pubDate>Thu, 10 Dec 2026 11:42:05 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30fe/live/86c32970-f489-11f1-82ed-d7a9ea026b70.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Every pregnant woman in England to have named midwifery team in maternity overhaul]]></title>
+            <description><![CDATA[The £70m investment in maternity care follows a series of scandals that led to hundreds of families suffering avoidable deaths and injuries.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmx201vnwxdpo#0</guid>
+            <pubDate>Thu, 10 Dec 2026 10:28:52 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37fd/live/6f61fbd0-f466-11f1-a177-cdd300155b36.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[2027 'virtually certain' to be world's hottest on record, says Met Office]]></title>
+            <description><![CDATA[The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.]]></description>
+            <link>https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo#0</guid>
+            <pubDate>Thu, 10 Dec 2026 00:31:09 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7603/live/b25a8f20-f401-11f1-a443-271e54337b63.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Apprentice star made 'millions' selling unproven treatment for illness and disease]]></title>
+            <description><![CDATA[Experts reject Jessica Cunningham's claim that Belief Coding is "science backed".]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c39m1gwwdlgo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c39m1gwwdlgo#0</guid>
+            <pubDate>Thu, 10 Dec 2026 00:54:07 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/126d/live/9d103f50-a84a-11f1-80f8-c33181935c5a.png"/>
+        </item>
+        <item>
+            <title><![CDATA[GCHQ reveals code-cracking challenge in this year's Christmas card]]></title>
+            <description><![CDATA[Jumbled Christmas lyrics feature in this year's list of famously tricky puzzles released by the intelligence agency.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c5m2lppz194no?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c5m2lppz194no#0</guid>
+            <pubDate>Thu, 10 Dec 2026 01:33:05 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b3f9/live/fd5353c0-f3db-11f1-b3ea-7d6e4c523b25.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Bowel mesh scandal patients in chronic pain still waiting for treatment]]></title>
+            <description><![CDATA[Women affected by Tony Dixon's surgery say they are still waiting for treatment and justice.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cw24e9v691vyo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw24e9v691vyo#0</guid>
+            <pubDate>Thu, 10 Dec 2026 06:30:12 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/407d/live/96d280e0-f3ee-11f1-b8ff-c92a45682c89.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Former BBC rugby union correspondent Robertson dies, aged 81]]></title>
+            <description><![CDATA[Ian Robertson, who spent more than 40 years behind the microphone calling rugby union's biggest moments for BBC Sport, has died.]]></description>
+            <link>https://www.bbc.co.uk/sport/rugby-union/articles/c3ewvprq5k5ko?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/rugby-union/articles/c3ewvprq5k5ko#0</guid>
+            <pubDate>Thu, 10 Dec 2026 08:15:27 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/72ce/live/011518e0-f3eb-11f1-8b6e-afff613566be.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Tax rebates to help councils clear up illegal waste sites]]></title>
+            <description><![CDATA[Landowners and farmers have criticised the government for failing to offer the rebate to other victims of waste crime.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c3174ye7p5ryo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c3174ye7p5ryo#1</guid>
+            <pubDate>Thu, 10 Dec 2026 11:10:54 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/502c/live/91803f30-f478-11f1-a84a-317f12e8f123.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Minister says wife's £2m stake in tech firm given NHS deal was declared correctly]]></title>
+            <description><![CDATA[Stephen Kinnock says he properly declared £2m in shares his wife reportedly owns.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/ckz745e7z2g9o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ckz745e7z2g9o#1</guid>
+            <pubDate>Thu, 10 Dec 2026 11:26:41 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d686/live/24c3d1c0-f475-11f1-a84a-317f12e8f123.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Boy, 4, found dead in pond named by police]]></title>
+            <description><![CDATA[A man and a woman arrested on suspicion of neglect are to be held for longer by police.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cwzd92eprdr7o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwzd92eprdr7o#1</guid>
+            <pubDate>Wed, 09 Dec 2026 18:28:27 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/006c/live/2c61d300-f3fd-11f1-a443-271e54337b63.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Authorities warn adding BBC levy to council tax could see non-payment rise]]></title>
+            <description><![CDATA[Andy Burnham repeatedly refused to rule out various options to fund the BBC, including adding a charge to household bills.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwlympel47pjo#1</guid>
+            <pubDate>Thu, 10 Dec 2026 11:48:21 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ee9/live/20605a60-f3e2-11f1-8195-9b194497d3ab.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA['I thought I was going to drown': Factory worker's ordeal in pit of cheese waste]]></title>
+            <description><![CDATA[Ian McLatchie spent 10 minutes submerged up to his chest in effluent at a dairy plant in Lockerbie.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cm20qkgk41k3o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm20qkgk41k3o#1</guid>
+            <pubDate>Thu, 10 Dec 2026 06:13:37 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa38/live/d7975450-e36f-11f1-a094-5fdc692f3e33.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Regular gaming may help visual skills, study suggests]]></title>
+            <description><![CDATA[Researchers says there may be a positive side to gaming that is often overlooked.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cm93r62de53po?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm93r62de53po#1</guid>
+            <pubDate>Thu, 10 Dec 2026 06:19:21 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcf1/live/2a6b4840-f3ff-11f1-a443-271e54337b63.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Restore councillor raised concerns about antisemitism in party while trying to defect]]></title>
+            <description><![CDATA[The Bridgend councillor made the comments in an email seeking to rejoin Reform UK.  ]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cqe87pkxd226o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqe87pkxd226o#1</guid>
+            <pubDate>Thu, 10 Dec 2026 06:10:03 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d8b0/live/8cdab720-f424-11f1-98bd-7b8833281694.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[NI numbers and account information stolen in Hargreaves Lansdown cyber-attack]]></title>
+            <description><![CDATA[Other personal information including names and dates of birth was compromised in the incident.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo#1</guid>
+            <pubDate>Wed, 09 Dec 2026 19:19:54 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9bba/live/ba06fef0-f3ef-11f1-b8ff-c92a45682c89.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Investigation under way as Jeffrey Donaldson treated in hospital following prison assault]]></title>
+            <description><![CDATA[The former DUP leader and convicted child sex offender suffered facial injuries and required stitches following an altercation with another inmate]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cqn4ep9wrxzvo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqn4ep9wrxzvo#1</guid>
+            <pubDate>Thu, 10 Dec 2026 08:46:15 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4103/live/88dde6d0-f3ff-11f1-a443-271e54337b63.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Boys accused of murdering woman in bus attack]]></title>
+            <description><![CDATA[Three youths appear in court charged over the death of a woman hit by a piece of concrete on a bus.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cw24e2gelnpqo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw24e2gelnpqo#1</guid>
+            <pubDate>Wed, 09 Dec 2026 19:41:48 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7279/live/2788d780-f3ac-11f1-a094-5fdc692f3e33.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Diana's iconic 'revenge dress' sells for $5.8m at New York auction]]></title>
+            <description><![CDATA[The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cq8e083wdly0o#1</guid>
+            <pubDate>Wed, 09 Dec 2026 19:29:10 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e06c/live/b8bc9810-f404-11f1-a443-271e54337b63.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Labour Party investigating potential hack of members' details]]></title>
+            <description><![CDATA[A party spokesperson said they had "taken steps" to contain the incident and reported it to authorities.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo#1</guid>
+            <pubDate>Thu, 10 Dec 2026 01:10:17 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b70/live/e0db3700-f406-11f1-a443-271e54337b63.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Businesses told to patch systems over vulnerability in Microsoft software]]></title>
+            <description><![CDATA[The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go#1</guid>
+            <pubDate>Wed, 09 Dec 2026 19:05:08 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/432f/live/05be2300-f3f5-11f1-b8ff-c92a45682c89.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA['End of an era' as cooling towers demolished]]></title>
+            <description><![CDATA[West Burton A, one of the last coal-fired power stations in the UK, was closed in 2023.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/ck30g2y4veeeo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ck30g2y4veeeo#1</guid>
+            <pubDate>Wed, 09 Dec 2026 14:41:00 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5b23/live/55b59990-f3de-11f1-b3ea-7d6e4c523b25.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Iranian man denies spying on UK Foreign Office staff]]></title>
+            <description><![CDATA[It is alleged the taxi driver carried out surveillance on Foreign Office staff for Iran.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo#1</guid>
+            <pubDate>Wed, 09 Dec 2026 13:50:03 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd76/live/956b06d0-f3dc-11f1-a11e-7d1d67700488.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Thousands of families to receive £10 a week in Welsh government trial]]></title>
+            <description><![CDATA[The Welsh government wants to offer the money to the parents of 15,000 children aged under six.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c6n90pp09jx0o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6n90pp09jx0o#1</guid>
+            <pubDate>Wed, 09 Dec 2026 13:53:07 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b5f/live/1216c580-f3d2-11f1-a177-cdd300155b36.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Four arrested near RAF base face no further action]]></title>
+            <description><![CDATA[Two of the men have been charged under the National Security Act 2023.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c6702vg5qp59o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6702vg5qp59o#1</guid>
+            <pubDate>Wed, 09 Dec 2026 16:13:43 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1fa/live/d3e919a0-f3e7-11f1-8195-9b194497d3ab.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Man arrested after MP's office attacked with hammer]]></title>
+            <description><![CDATA[Police were called to Christian Wakeford's office in Radcliffe, Greater Manchester, at 15:00 GMT.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/ckge3p4wy1nwo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ckge3p4wy1nwo#1</guid>
+            <pubDate>Wed, 09 Dec 2026 20:23:37 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f37/live/65d6e160-f3fe-11f1-a443-271e54337b63.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Mother of Henry Nowak's killer refused bail]]></title>
+            <description><![CDATA[Kiran Kaur was detained under immigration powers after she was released early from a jail sentence.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/ck7v299nvee0o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ck7v299nvee0o#1</guid>
+            <pubDate>Wed, 09 Dec 2026 16:15:15 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f63d/live/8fe0dc80-5aa8-11f1-b277-cd187c78657d.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA['I'm awake', says runner injured in Colombia crash]]></title>
+            <description><![CDATA[MND runner Mike Humphreys, from East Yorkshire, wakes from a coma after being hit by a motorbike.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cqpv9p87nkrwo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqpv9p87nkrwo#1</guid>
+            <pubDate>Wed, 09 Dec 2026 13:25:01 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9de6/live/5fa2acc0-f3db-11f1-a11e-7d1d67700488.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Watch: A close up look at the four Turner Prize contenders]]></title>
+            <description><![CDATA[The BBC's culture editor Katie Razzall went to have a look at the artworks, which are on display at the Middlesbrough Institute of Modern Art.]]></description>
+            <link>https://www.bbc.co.uk/news/videos/c6dj177rn2y8o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/c6dj177rn2y8o#2</guid>
+            <pubDate>Thu, 10 Dec 2026 04:55:22 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0440/live/94686d90-f260-11f1-96a0-edd3735fea89.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Watch the moment Diana's iconic 'revenge dress' sells for $5.8m]]></title>
+            <description><![CDATA[The strapless evening dress was worn by the princess to a dinner in 1994, hours after the then-Prince Charles admitted to an affair during their marriage.]]></description>
+            <link>https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/c6d91p4x35ngo#2</guid>
+            <pubDate>Wed, 09 Dec 2026 16:55:04 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/806a/live/3eb68750-f3f6-11f1-a11e-7d1d67700488.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Robert Pattinson on Bond: 'I've been shooting Batman, so it doesn't feel real yet']]></title>
+            <description><![CDATA[The actor told the BBC it was "beyond my imagination" to be going from playing Batman to James Bond.]]></description>
+            <link>https://www.bbc.co.uk/news/videos/c98r78z3dx3po?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/c98r78z3dx3po#2</guid>
+            <pubDate>Wed, 09 Dec 2026 19:21:53 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1287/live/d4155420-f473-11f1-a11e-7d1d67700488.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Harry Potter stars on 'surreal' time filming new TV series]]></title>
+            <description><![CDATA[Dominic McLaughlin, Arabella Stanton and Alastair Stout speak to BBC Newsround about the new TV series.]]></description>
+            <link>https://www.bbc.co.uk/news/videos/cwm2m904m031o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/cwm2m904m031o#2</guid>
+            <pubDate>Mon, 07 Dec 2026 11:51:08 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd60/live/46b34ae0-f240-11f1-a094-5fdc692f3e33.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA['The foundation felt like burning': How to avoid buying fake cosmetics online]]></title>
+            <description><![CDATA[Giorgia Aloi details the skin reaction her mother got from a counterfeit foundation and experts share tips on how to spot the fakes. ]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo#3</guid>
+            <pubDate>Thu, 10 Dec 2026 01:28:27 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78f4/live/100102f0-f324-11f1-99b6-a35a62fa4264.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[AI is helping fight crime – but should it?]]></title>
+            <description><![CDATA[The Bedfordshire force says the technology is saving it £2m a year but critics have some concerns.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/crx238vk2jzvo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/crx238vk2jzvo#3</guid>
+            <pubDate>Thu, 10 Dec 2026 06:10:04 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21d8/live/86af1790-ecba-11f1-8c26-c73f200610dd.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Is it safe for teens to lift weights? What the evidence says]]></title>
+            <description><![CDATA[A look at why gyms impose restrictions on under 16s - and whether the rules are justified.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c9772jz3rr1lo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c9772jz3rr1lo#3</guid>
+            <pubDate>Thu, 10 Dec 2026 01:27:35 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0153/live/c1141b50-f3fa-11f1-a443-271e54337b63.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Inside the BBC funding crisis: Could it still clinch the deal it wants?]]></title>
+            <description><![CDATA[The last week has marked a real existential threat for the BBC, writes Katie Razzall, but some insiders hope it could still pull off a coup.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cqj3kpkxyp08o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqj3kpkxyp08o#3</guid>
+            <pubDate>Wed, 09 Dec 2026 21:52:36 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5ce/live/eabe59f0-f415-11f1-90a5-01f102bdb52c.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA['I want to be Self, not Littler' - meet darts' new teenage prodigy]]></title>
+            <description><![CDATA[Teenage sensation Archie Self is preparing for his World Darts Championship debut and - despite comparisons with Luke Littler - is determined to forge his own path.]]></description>
+            <link>https://www.bbc.co.uk/sport/darts/articles/c9e85p3g06e2o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/darts/articles/c9e85p3g06e2o#3</guid>
+            <pubDate>Thu, 10 Dec 2026 06:10:49 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28a4/live/87aa96c0-f3da-11f1-b3ea-7d6e4c523b25.jpg"/>
+        </item>
+    </channel>
+</rss>

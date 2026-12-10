@@ -1,0 +1,426 @@
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+    <channel>
+        <title><![CDATA[BBC News]]></title>
+        <description><![CDATA[BBC News - Business]]></description>
+        <link>https://www.bbc.co.uk/news/business</link>
+        <image>
+            <url>https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif</url>
+            <title>BBC News</title>
+            <link>https://www.bbc.co.uk/news/business</link>
+        </image>
+        <generator>RSS for Node</generator>
+        <lastBuildDate>Thu, 10 Dec 2026 11:55:07 GMT</lastBuildDate>
+        <atom:link href="https://feeds.bbci.co.uk/news/business/rss.xml" rel="self" type="application/rss+xml"/>
+        <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
+        <language><![CDATA[en-gb]]></language>
+        <ttl>15</ttl>
+        <item>
+            <title><![CDATA[Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal]]></title>
+            <description><![CDATA[Huang's conduct has led to several investigations into Nvidia's operations.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw62pd2vdv0go#0</guid>
+            <pubDate>Thu, 10 Dec 2026 10:10:25 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/320f/live/d064dfd0-f432-11f1-a177-cdd300155b36.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Ofcom not 'shying away from fight' with tech firms on under-16s social media ban]]></title>
+            <description><![CDATA[The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c84gnypv12qxo#0</guid>
+            <pubDate>Thu, 10 Dec 2026 08:18:07 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/beb9/live/1dba8c50-f472-11f1-a84a-317f12e8f123.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Federal Reserve hikes US interest rate and signals further rises likely in 2027]]></title>
+            <description><![CDATA[It comes after Trump called higher interest rates "very unfair" and said lower rates would help the government pay down its debt.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cxlylp5lg25vo#0</guid>
+            <pubDate>Wed, 09 Dec 2026 21:02:37 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcf2/live/bf058e30-f41c-11f1-90a5-01f102bdb52c.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Businesses told to patch systems over vulnerability in Microsoft software]]></title>
+            <description><![CDATA[The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go#0</guid>
+            <pubDate>Wed, 09 Dec 2026 19:05:08 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/432f/live/05be2300-f3f5-11f1-b8ff-c92a45682c89.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[NI numbers and account information stolen in Hargreaves Lansdown cyber-attack]]></title>
+            <description><![CDATA[Other personal information including names and dates of birth was compromised in the incident.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo#0</guid>
+            <pubDate>Wed, 09 Dec 2026 19:19:54 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9bba/live/ba06fef0-f3ef-11f1-b8ff-c92a45682c89.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[More teetotallers, more trade wars - the woes facing California's wine industry]]></title>
+            <description><![CDATA[Sales of the state's wines have been falling, but dynamic smaller producers are still growing.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/crx20e1vw5gno#0</guid>
+            <pubDate>Thu, 10 Dec 2026 00:00:10 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f60/live/8a4c1b50-f2d7-11f1-99a1-253766e7ad8b.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Chinese graduates are paying to secure office jobs - only to find they may have been scammed]]></title>
+            <description><![CDATA[Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwx2e13md5k8o#0</guid>
+            <pubDate>Wed, 09 Dec 2026 23:05:22 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Fed raises interest rates as Trump demands a cut - here's what it means]]></title>
+            <description><![CDATA[The Federal Reserve's interest rate decisions affect everything from mortgages to car loans]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cr15jxzv4w24o#1</guid>
+            <pubDate>Wed, 09 Dec 2026 21:05:59 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/603d/live/f10b6700-f3e6-11f1-bdba-ebb1423ae681.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Why the Man City scandal's been met by a wall of silence in Abu Dhabi]]></title>
+            <description><![CDATA[The scandal hasn't done Abu Dhabi's reputation in the UK any good, but whether that applies more broadly is up for debate.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo#1</guid>
+            <pubDate>Wed, 09 Dec 2026 14:44:10 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5e1/live/bb3cb970-f3e7-11f1-bdba-ebb1423ae681.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[UK government drops JCB from event after claims it sold diggers to Russia]]></title>
+            <description><![CDATA[The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cq1j62w4drdgo#1</guid>
+            <pubDate>Thu, 10 Dec 2026 10:26:20 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cef0/live/119dc520-f3f7-11f1-8195-9b194497d3ab.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Megaspeed denies links to man accused of diverting Nvidia chips to China]]></title>
+            <description><![CDATA[Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6jd7pvllve8o#1</guid>
+            <pubDate>Wed, 09 Dec 2026 17:45:48 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/128c/live/34719bb0-f3ef-11f1-b8ff-c92a45682c89.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Anthropic tries to block Claude AI from being used to crack security systems]]></title>
+            <description><![CDATA[Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmg46px4gee7o#1</guid>
+            <pubDate>Wed, 09 Dec 2026 13:08:04 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Are you one of the millions who will get a £10 Christmas bonus?]]></title>
+            <description><![CDATA[Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cv8e08le9z0eo#1</guid>
+            <pubDate>Wed, 09 Dec 2026 00:00:11 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7e0/live/76c59ce0-f3d2-11f1-8195-9b194497d3ab.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Ferrari boss says controversial EV was launched in wrong colour]]></title>
+            <description><![CDATA[The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o#1</guid>
+            <pubDate>Wed, 09 Dec 2026 09:57:07 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d750/live/61a08e50-f388-11f1-b1cc-9feef72b348a.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China]]></title>
+            <description><![CDATA[Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm3wg2131z7yo#1</guid>
+            <pubDate>Tue, 08 Dec 2026 18:58:15 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fff/live/02404ab0-f3a4-11f1-b64c-832f19e17473.png"/>
+        </item>
+        <item>
+            <title><![CDATA[L&G confirms it will lose more than 300 staff]]></title>
+            <description><![CDATA[The latest announcement is part of the company's job cuts plan unveiled in September.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cqly4prvdv36o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqly4prvdv36o#1</guid>
+            <pubDate>Wed, 09 Dec 2026 11:17:27 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8ed5/live/e6f62bd0-f3bc-11f1-aa6d-cfaee771ca81.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA['Knock louder!' - Parcel delivery firms may face stricter rules]]></title>
+            <description><![CDATA[Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo#1</guid>
+            <pubDate>Tue, 08 Dec 2026 13:37:16 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5daa/live/1c5c9e90-f2f4-11f1-9540-23dedee026a3.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Call to speed up botched insulation repairs over fears it could take 10 years]]></title>
+            <description><![CDATA[Just 2,227 properties have had repair works completed since the government launched a remediation programme last year.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c699ekxd7kpzo#1</guid>
+            <pubDate>Tue, 08 Dec 2026 15:47:05 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c48/live/e26e0880-f2f4-11f1-9563-dd8fe5256796.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[World on borrowed time with AI safety, Microsoft warns]]></title>
+            <description><![CDATA[Microsoft president Brad Smith says the world should not wait for "something truly catastrophic" before acting.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c5vg2zxnz743o#1</guid>
+            <pubDate>Tue, 08 Dec 2026 17:47:05 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad6f/live/c5c01b70-f32f-11f1-99b6-a35a62fa4264.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Nvidia made 'non-public' agreement with China, top lawyer tells Congress]]></title>
+            <description><![CDATA[Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo#1</guid>
+            <pubDate>Tue, 08 Dec 2026 10:17:17 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Tories pledge to scrap stamp duty on shares for most companies]]></title>
+            <description><![CDATA[The plan received backing from the London Stock Exchange but would not initially cover the biggest companies. ]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqj6lpk814xdo#1</guid>
+            <pubDate>Tue, 08 Dec 2026 12:40:14 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6999/live/061c7b10-f302-11f1-b77b-4144a083dc41.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[India to release bulk whisky held in trade tariff row]]></title>
+            <description><![CDATA[The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo#1</guid>
+            <pubDate>Tue, 08 Dec 2026 11:13:22 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae0a/live/7726b540-f2f9-11f1-b2f5-7586a7efd2e4.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Retail giant Woolworths and Australia Post hit by suspected cyber-attacks]]></title>
+            <description><![CDATA[The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ckn90q9y3geyo#1</guid>
+            <pubDate>Tue, 08 Dec 2026 11:35:44 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7679/live/184bad30-f2d3-11f1-ab99-9f04c3706548.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Social media to be banned for under-16s from May]]></title>
+            <description><![CDATA[The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6ly59eq830po#1</guid>
+            <pubDate>Mon, 07 Dec 2026 22:30:03 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7ad/live/a86bf040-f28e-11f1-99b6-a35a62fa4264.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[More than 10,000 homes built on flood-risk land this year]]></title>
+            <description><![CDATA[Thousands of new homes have been built on flood zones this year, analysis by Ordnance Survey finds.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6eq41p88n0eo#1</guid>
+            <pubDate>Tue, 08 Dec 2026 01:30:12 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b067/live/d2fd7650-f214-11f1-aa37-a9310bdd8731.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Elon Musk's Tesla and SpaceX call off talks over mega-merger]]></title>
+            <description><![CDATA[A combination of the two companies would have marked one of the largest mergers in history.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmq5v9qpz638o#1</guid>
+            <pubDate>Mon, 07 Dec 2026 14:50:45 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ad9/live/b9373db0-f240-11f1-a094-5fdc692f3e33.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[A resurgence for the soap that grows on trees]]></title>
+            <description><![CDATA[After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmx29j2918xro#2</guid>
+            <pubDate>Wed, 09 Dec 2026 00:00:08 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc94/live/e2d6b600-e8db-11f1-a094-5fdc692f3e33.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Why people see totally different social media comments]]></title>
+            <description><![CDATA[Why do Facebook and Instagram show different comments to different people and does it matter?]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwn70dlxn31vo#2</guid>
+            <pubDate>Fri, 04 Dec 2026 00:14:54 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6078/live/02f217d0-e81a-11f1-99a1-253766e7ad8b.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA['It used to be against my morals': The young defence entrepreneurs]]></title>
+            <description><![CDATA[The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6wy070x0j8do#2</guid>
+            <pubDate>Thu, 03 Dec 2026 00:08:05 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11ef/live/46ae1df0-ed62-11f1-99b6-a35a62fa4264.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Could hackers take control of your car?]]></title>
+            <description><![CDATA[Automotive security experts warn that cars are increasingly likely to be attacked by hackers. ]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm98x37pn9z2o#2</guid>
+            <pubDate>Wed, 02 Dec 2026 00:49:42 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2953/live/f714a640-e3fe-11f1-99a1-253766e7ad8b.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Why is there a shortage of 'wizard' elevator mechanics?]]></title>
+            <description><![CDATA[The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c52e8k19y94mo#2</guid>
+            <pubDate>Fri, 27 Nov 2026 00:02:19 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c0e/live/0c8a5940-e7e0-11f1-99a1-253766e7ad8b.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Why a bottled water scare has exposed India's struggle for safe drinking water]]></title>
+            <description><![CDATA[India's biggest water brand has pushed back after regulators said they found a sample from it to be unsafe.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ckregv25130do#2</guid>
+            <pubDate>Mon, 30 Nov 2026 00:20:52 GMT</pubDate>
+            <media:thumbnail width="240" height="160" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b550/live/e15f3410-ea42-11f1-9fc4-ef897a334b75.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Guitar wars - the transatlantic battle over the Stratocaster]]></title>
+            <description><![CDATA[US company Fender is in dispute with a German firm that makes generic versions of its key model.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cqd01l9x8k48o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqd01l9x8k48o#2</guid>
+            <pubDate>Thu, 26 Nov 2026 00:01:37 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/67c1/live/7aa1e2b0-e80b-11f1-99a1-253766e7ad8b.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Why tiny cars are taking off across Europe]]></title>
+            <description><![CDATA[Once seen as a car for elderly, rural people, tiny cars are being embraced by a younger demographic.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cmwy9jne0g7qo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmwy9jne0g7qo#2</guid>
+            <pubDate>Wed, 25 Nov 2026 00:34:05 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2edb/live/5d054030-ddcf-11f1-b441-2b33b063138f.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[I pay £250 a month for someone else to do my life admin - it's worth it]]></title>
+            <description><![CDATA[Busy mothers on both sides of the Atlantic are paying companies to handle their to-do lists.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c6zjr3g13zkno?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6zjr3g13zkno#2</guid>
+            <pubDate>Tue, 24 Nov 2026 00:01:04 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a207/live/9dc35180-e378-11f1-b879-03485a55c082.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[San Francisco is enjoying an AI boom, but worries about a crash are growing]]></title>
+            <description><![CDATA[AI employees in the industry's epicentre - San Francisco - worry that the sector is overheated.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cqe9k09j9jv4o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqe9k09j9jv4o#2</guid>
+            <pubDate>Mon, 23 Nov 2026 00:08:00 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/06d6/live/b3d40440-e712-11f1-a094-5fdc692f3e33.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Should AI be judging our credit worthiness?]]></title>
+            <description><![CDATA[Would AI be a good judge of whether you should get a mortgage, car loan or mobile phone contract?]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c6d94pzk9vleo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6d94pzk9vleo#2</guid>
+            <pubDate>Fri, 20 Nov 2026 07:32:19 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5352/live/663fec10-d765-11f1-93e1-3b657b665bcf.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Can you trim your Christmas food bill?]]></title>
+            <description><![CDATA[With the cost of living continuing to put pressure on household budgets, families are looking for ways to enjoy Christmas without spending a fortune.]]></description>
+            <link>https://www.bbc.co.uk/news/videos/c9j3kp4x214ro?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/c9j3kp4x214ro#3</guid>
+            <pubDate>Thu, 10 Dec 2026 06:19:52 GMT</pubDate>
+            <media:thumbnail width="240" height="160" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6850/live/230e9960-f401-11f1-a177-cdd300155b36.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Third of adults struggle financially, survey says]]></title>
+            <description><![CDATA[A survey says 31% of adults reported financial difficulties, a similar proportion to 2025 (30%). ]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c6x291k9198go?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6x291k9198go#3</guid>
+            <pubDate>Wed, 09 Dec 2026 15:52:06 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/065e/live/8b4fff40-b8c1-11f0-9350-555203861c0e.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Living wage campaign sets higher rate for 2027]]></title>
+            <description><![CDATA[The Jersey Living Wage Campaign has decided what minimum income is needed to meet basic needs.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/ck79248w3077o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ck79248w3077o#3</guid>
+            <pubDate>Wed, 09 Dec 2026 15:40:05 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bee8/live/90665f80-f31f-11f1-b94d-ad6c8e568ee6.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Are you eligible for a £10 Christmas bonus?]]></title>
+            <description><![CDATA[Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas]]></description>
+            <link>https://www.bbc.co.uk/news/videos/ck9d7327qj26o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/ck9d7327qj26o#3</guid>
+            <pubDate>Wed, 09 Dec 2026 14:56:28 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a96/live/8b877b70-f3dd-11f1-8195-9b194497d3ab.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA['Oil costs are so high I boil a kettle to wash up']]></title>
+            <description><![CDATA[With oil prices high, resident and businesses are having to find new ways to save money.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo#3</guid>
+            <pubDate>Wed, 09 Dec 2026 06:38:04 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8cf1/live/fda18d60-f273-11f1-bd79-bb64d71299ee.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[My hometown shows that high streets have to change or die]]></title>
+            <description><![CDATA[Aberdeen is launching an ambitious bid to revive its struggling centre. Could it offer lessons for other high streets?]]></description>
+            <link>https://www.bbc.co.uk/news/articles/crd689de186jo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/crd689de186jo#4</guid>
+            <pubDate>Sun, 27 Sep 2026 23:05:53 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d7eb/live/7686be90-b8cb-11f1-a430-4d16ee157c41.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Europe's car makers are in crisis. Will the threat of war rescue them?]]></title>
+            <description><![CDATA[Auto executives across Europe hope rearmament can help them flex their industrial muscles once more.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c6vgyq598k9po?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6vgyq598k9po#4</guid>
+            <pubDate>Fri, 25 Sep 2026 08:31:56 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9282/live/a5ccbcd0-b660-11f1-b1d1-571ed4d7ff2c.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Aviation faces hotter, stormier skies – and passengers might have to accept more disruption]]></title>
+            <description><![CDATA[Are people going to have to increasingly accept more delays and diversions as the effects of climate change intensify?]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cm274p8m88lo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm274p8m88lo#4</guid>
+            <pubDate>Sat, 05 Sep 2026 23:20:00 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5b63/live/c35016e0-a872-11f1-a291-b542ee92de7c.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Why the UK is dithering over what to do about e-scooters]]></title>
+            <description><![CDATA[Why is it taking so long for the government to regulate them, and what are the consequences of delay?]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cn4nvn9w00no?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cn4nvn9w00no#4</guid>
+            <pubDate>Wed, 22 Jul 2026 23:51:24 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db6/live/f8819640-8423-11f1-bee8-53ce494e1abc.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Why Gen Z are planning for life without a state pension]]></title>
+            <description><![CDATA[Many younger people do not believe the state pension will exist when they are older]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c8e2yp1gg37o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c8e2yp1gg37o#4</guid>
+            <pubDate>Tue, 30 Jun 2026 23:05:19 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a03/live/0c434d60-716c-11f1-8e1d-bbbb1017d210.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[What Jensen Huang's $1 Nvidia salary actually means]]></title>
+            <description><![CDATA[In its filing to the US Securities and Exchange Commission, Nvidia said Jensen Huang had agreed "to reduce his annual base salary to $1". After returning to lead the company he co-founded, Huang agreed to have his base pay cut from a previous salary of $1.5m, and receive no bonuses until 2028.]]></description>
+            <link>https://www.bbc.co.uk/news/videos/c5742ymzkpyxo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/c5742ymzkpyxo#5</guid>
+            <pubDate>Thu, 10 Dec 2026 07:44:17 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a28/live/ad027980-f469-11f1-8195-9b194497d3ab.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Why the US central bank has raised interest rates despite Trump's call for cuts]]></title>
+            <description><![CDATA[President Trump earlier this week fumed at the Fed, demanding a "giant" cut as he went on to claim rates are currently "far too high".]]></description>
+            <link>https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/c64gn41vw8k9o#5</guid>
+            <pubDate>Wed, 09 Dec 2026 19:12:42 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b0d/live/eaa6b870-f403-11f1-a177-cdd300155b36.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Are you eligible for a £10 Christmas bonus?]]></title>
+            <description><![CDATA[Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas]]></description>
+            <link>https://www.bbc.co.uk/news/videos/ck9d7327qj26o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/ck9d7327qj26o#5</guid>
+            <pubDate>Wed, 09 Dec 2026 14:56:28 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a96/live/8b877b70-f3dd-11f1-8195-9b194497d3ab.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Trump given NBA championship ring]]></title>
+            <description><![CDATA[BBC Sport's Sam Harris explains how US President Donald Trump was given an NBA championship ring.]]></description>
+            <link>https://www.bbc.co.uk/sport/basketball/videos/c5742rxjwj7ko?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/basketball/videos/c5742rxjwj7ko#5</guid>
+            <pubDate>Tue, 08 Dec 2026 12:59:47 GMT</pubDate>
+            <media:thumbnail width="240" height="426" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/97e7/live/dbb515e0-f305-11f1-a094-5fdc692f3e33.jpg"/>
+        </item>
+    </channel>
+</rss>

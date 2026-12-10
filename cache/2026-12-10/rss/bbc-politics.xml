@@ -1,0 +1,508 @@
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+    <channel>
+        <title><![CDATA[BBC News]]></title>
+        <description><![CDATA[BBC News - Politics]]></description>
+        <link>https://www.bbc.co.uk/news/politics</link>
+        <image>
+            <url>https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif</url>
+            <title>BBC News</title>
+            <link>https://www.bbc.co.uk/news/politics</link>
+        </image>
+        <generator>RSS for Node</generator>
+        <lastBuildDate>Thu, 10 Dec 2026 11:55:09 GMT</lastBuildDate>
+        <atom:link href="https://feeds.bbci.co.uk/news/politics/rss.xml" rel="self" type="application/rss+xml"/>
+        <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
+        <language><![CDATA[en-gb]]></language>
+        <ttl>15</ttl>
+        <item>
+            <title><![CDATA[Eritrean nationals blocked from UK after row over migrant returns]]></title>
+            <description><![CDATA[It marks the first time the UK has used a blanket visa suspension against an entire country.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw772ynrdl03o#0</guid>
+            <pubDate>Thu, 10 Dec 2026 11:42:05 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30fe/live/86c32970-f489-11f1-82ed-d7a9ea026b70.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Inside the BBC funding crisis: Could it still clinch the deal it wants?]]></title>
+            <description><![CDATA[The last week has marked a real existential threat for the BBC, writes Katie Razzall, but some insiders hope it could still pull off a coup.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cqj3kpkxyp08o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqj3kpkxyp08o#0</guid>
+            <pubDate>Wed, 09 Dec 2026 21:52:36 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5ce/live/eabe59f0-f415-11f1-90a5-01f102bdb52c.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Minister says wife's £2m stake in tech firm given NHS deal was declared correctly]]></title>
+            <description><![CDATA[Stephen Kinnock says he properly declared £2m in shares his wife reportedly owns.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/ckz745e7z2g9o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ckz745e7z2g9o#0</guid>
+            <pubDate>Thu, 10 Dec 2026 11:26:41 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d686/live/24c3d1c0-f475-11f1-a84a-317f12e8f123.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Tax rebates to help councils clear up illegal waste sites]]></title>
+            <description><![CDATA[Landowners and farmers have criticised the government for failing to offer the rebate to other victims of waste crime.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c3174ye7p5ryo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c3174ye7p5ryo#0</guid>
+            <pubDate>Thu, 10 Dec 2026 11:10:54 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/502c/live/91803f30-f478-11f1-a84a-317f12e8f123.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Labour Party investigating potential hack of members' details]]></title>
+            <description><![CDATA[A party spokesperson said they had "taken steps" to contain the incident and reported it to authorities.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo#0</guid>
+            <pubDate>Thu, 10 Dec 2026 01:10:17 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b70/live/e0db3700-f406-11f1-a443-271e54337b63.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[UK government drops JCB from event after claims it sold diggers to Russia]]></title>
+            <description><![CDATA[The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cq1j62w4drdgo#0</guid>
+            <pubDate>Thu, 10 Dec 2026 10:26:20 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cef0/live/119dc520-f3f7-11f1-8195-9b194497d3ab.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Burnham's Man City disclosures held up by fears of missing meetings]]></title>
+            <description><![CDATA[Concerns that some of the PM's dealings with the club were still missing has delayed publication.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo#0</guid>
+            <pubDate>Wed, 09 Dec 2026 08:59:27 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/379f/live/d6f72d80-f3a6-11f1-a094-5fdc692f3e33.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Authorities warn adding BBC levy to council tax could see non-payment rise]]></title>
+            <description><![CDATA[Andy Burnham repeatedly refused to rule out various options to fund the BBC, including adding a charge to household bills.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwlympel47pjo#1</guid>
+            <pubDate>Thu, 10 Dec 2026 11:48:21 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ee9/live/20605a60-f3e2-11f1-8195-9b194497d3ab.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Burnham holds cross-party talks on social care ahead of review]]></title>
+            <description><![CDATA[It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo#1</guid>
+            <pubDate>Wed, 09 Dec 2026 17:18:29 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/392a/live/9ae2d540-f37b-11f1-99b6-a35a62fa4264.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Every pregnant woman in England to have named midwifery team in maternity overhaul]]></title>
+            <description><![CDATA[The £70m investment in maternity care follows a series of scandals that led to hundreds of families suffering avoidable deaths and injuries.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmx201vnwxdpo#1</guid>
+            <pubDate>Thu, 10 Dec 2026 10:28:52 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37fd/live/6f61fbd0-f466-11f1-a177-cdd300155b36.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Ofcom not 'shying away from fight' with tech firms on under-16s social media ban]]></title>
+            <description><![CDATA[The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c84gnypv12qxo#1</guid>
+            <pubDate>Thu, 10 Dec 2026 08:18:07 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/beb9/live/1dba8c50-f472-11f1-a84a-317f12e8f123.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Labour MP reinstated after Covid loan probe]]></title>
+            <description><![CDATA[MP Perran Moon says he faced a "tough couple of months" after being suspended by the Labour Party.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/ck3rg25wd155o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ck3rg25wd155o#1</guid>
+            <pubDate>Thu, 10 Dec 2026 07:20:17 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13e9/live/fe8048f0-f405-11f1-a443-271e54337b63.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Restore councillor raised concerns about antisemitism in party while trying to defect]]></title>
+            <description><![CDATA[The Bridgend councillor made the comments in an email seeking to rejoin Reform UK.  ]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cqe87pkxd226o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqe87pkxd226o#1</guid>
+            <pubDate>Thu, 10 Dec 2026 06:10:03 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d8b0/live/8cdab720-f424-11f1-98bd-7b8833281694.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[PM warns against hostile environment for migrants]]></title>
+            <description><![CDATA[Andy Burnham responds in the Commons to calls from Rupert Lowe MP to back his illegal migrant plan.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cmy4925v9qlvo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmy4925v9qlvo#1</guid>
+            <pubDate>Wed, 09 Dec 2026 16:47:04 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ead2/live/569c6fc0-f3e1-11f1-a5f1-83ee899864b6.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Minister rejects calls to ban new homes on flood-risk land]]></title>
+            <description><![CDATA[Emma Hardy insists it is possible to build more homes in a way that protects them from flooding.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cj20q2y6qze5o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cj20q2y6qze5o#1</guid>
+            <pubDate>Wed, 09 Dec 2026 14:19:12 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0b6/live/29569770-ee6e-11f1-b90e-97940d1d4fba.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Thousands of families to receive £10 a week in Welsh government trial]]></title>
+            <description><![CDATA[The Welsh government wants to offer the money to the parents of 15,000 children aged under six.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c6n90pp09jx0o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6n90pp09jx0o#1</guid>
+            <pubDate>Wed, 09 Dec 2026 13:53:07 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b5f/live/1216c580-f3d2-11f1-a177-cdd300155b36.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[MPs approve initial £3bn to begin revamp of Parliament]]></title>
+            <description><![CDATA[A decision on plans for a longer-term, more expensive restoration of Parliament is expected in 2030.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c3pw4jeellk1o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c3pw4jeellk1o#1</guid>
+            <pubDate>Tue, 08 Dec 2026 20:35:24 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3c34/live/50a56bf0-029f-11f1-83c7-d3f8c9b1ecc5.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Amount jurors can claim for lost earnings should increase, peers say]]></title>
+            <description><![CDATA[A report by the House of Lords Justice and Home Affairs Committee highlights that rates have not been updated since 2010.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/ck868dp7pv76o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ck868dp7pv76o#1</guid>
+            <pubDate>Wed, 09 Dec 2026 02:18:13 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2deb/live/a1eaa840-1925-11f0-8122-0b29abf84eb2.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Flexibility on £1.5bn budget offer, but Stormont must raise £600m]]></title>
+            <description><![CDATA[Pay rows could be settled by front-loading £1.5bn budget offer but Stormont must still raise revenue.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cm93r6g31219o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm93r6g31219o#1</guid>
+            <pubDate>Tue, 08 Dec 2026 22:25:55 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c643/live/8382fc40-f30d-11f1-88b9-059a8c8889e3.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Mother of Henry Nowak's killer detained after early prison sentence release]]></title>
+            <description><![CDATA[Indian national Kiran Kaur faces an immigration hearing as the government looks to deport her.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o#1</guid>
+            <pubDate>Tue, 08 Dec 2026 15:46:32 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0758/live/790ba870-f326-11f1-99b6-a35a62fa4264.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Social media ban will be 'emergency brake' for online harm to children, government says]]></title>
+            <description><![CDATA[The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c620521px5xzo#1</guid>
+            <pubDate>Tue, 08 Dec 2026 17:14:28 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c42/live/2f310430-f32f-11f1-bdf3-0bcad70d3196.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Household levy being considered for BBC funding, minister confirms]]></title>
+            <description><![CDATA[The culture secretary says the only funding options ruled out were "full-scale commercialisation" or through general taxation.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo#1</guid>
+            <pubDate>Tue, 08 Dec 2026 16:29:45 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/95f4/live/f5ff5880-f30e-11f1-a094-5fdc692f3e33.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Tories pledge to scrap stamp duty on shares for most companies]]></title>
+            <description><![CDATA[The plan received backing from the London Stock Exchange but would not initially cover the biggest companies. ]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqj6lpk814xdo#1</guid>
+            <pubDate>Tue, 08 Dec 2026 12:40:14 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6999/live/061c7b10-f302-11f1-b77b-4144a083dc41.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[MPs back Burnham's EU reset bill as Brexit divisions return]]></title>
+            <description><![CDATA[MPs give the green light to a draft law to deliver deals unveiled by the prime minister last month.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cm5y1l8zz77zo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm5y1l8zz77zo#1</guid>
+            <pubDate>Mon, 07 Dec 2026 23:15:11 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e20c/live/4dcf9190-f28f-11f1-9020-0dbe44e8ab5c.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Is Burnham on track to meet his rough sleeping pledge by Christmas?]]></title>
+            <description><![CDATA[With just over a fortnight to go before Andy Burnham's self-imposed deadline, councils and charities tell the BBC about the challenges they face.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cmz6q7e2g7y8o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmz6q7e2g7y8o#1</guid>
+            <pubDate>Tue, 08 Dec 2026 06:30:34 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6fec/live/599306b0-f271-11f1-bd79-bb64d71299ee.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Reform politician's Reddit account was banned for hateful content]]></title>
+            <description><![CDATA[Joe Martin had told women to lose weight and made derogatory remarks about Islam and immigrants.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c6n4k330g5wko?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6n4k330g5wko#1</guid>
+            <pubDate>Tue, 08 Dec 2026 15:30:07 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/855a/live/da189570-f26c-11f1-99a1-253766e7ad8b.png"/>
+        </item>
+        <item>
+            <title><![CDATA[What we know about Burnham's meetings with Man City]]></title>
+            <description><![CDATA[The number of meetings Andy Burnham had with the scandal-hit club may be about to become clear.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cjg46p5vzpgyo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cjg46p5vzpgyo#2</guid>
+            <pubDate>Thu, 10 Dec 2026 10:55:39 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61e8/live/059e20b0-bdb7-11f1-bc2e-018d645d8d21.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Councils say local government shake-up has cost millions and delayed decisions]]></title>
+            <description><![CDATA[Under paused plans the current system of county, district and borough councils would be replaced by unitary authorities in many areas.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cxvg2r6r9jgvo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cxvg2r6r9jgvo#2</guid>
+            <pubDate>Wed, 09 Dec 2026 01:18:02 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da17/live/930fa930-f301-11f1-b77b-4144a083dc41.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Why is Russia making a big deal over a fake Burnham-Macron call?]]></title>
+            <description><![CDATA[The UK and France dismissed it as fake, but the Kremlin reacts angrily to a transcript, purporting to be a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6kgvyl8405jo#2</guid>
+            <pubDate>Thu, 03 Dec 2026 18:48:17 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d280/live/f6a83770-ef44-11f1-ac9e-c777e43aa98b.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Who are the winners and losers from the Scottish Budget?]]></title>
+            <description><![CDATA[BBC Verify has examined what we know about how the Scottish Budget is likely to affect different groups across the country.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm868vjl9502o#2</guid>
+            <pubDate>Fri, 04 Dec 2026 06:26:00 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26a3/live/34056920-f23e-11f1-99b6-a35a62fa4264.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Nick Eardley: Burnham wants to lead on AI security - but agreement won't be easy]]></title>
+            <description><![CDATA[Andy Burnham told MPs that AI could tip into a technology that creates significant harm. ]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c8n501602qwzo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c8n501602qwzo#2</guid>
+            <pubDate>Mon, 30 Nov 2026 18:15:59 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b257/live/e9c9a470-ece8-11f1-a094-5fdc692f3e33.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[PM says no evidence of Russia's 'shadow fleet' in Channel - but analysis shows more than 100 tankers]]></title>
+            <description><![CDATA[More than 100 UK-sanctioned oil tankers linked to Russia have passed through the Channel since Andy Burnham became prime minister in July.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cxq6e0lre85zo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cxq6e0lre85zo#2</guid>
+            <pubDate>Tue, 01 Dec 2026 16:25:14 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb23/live/96eafbf0-ed8d-11f1-99a1-253766e7ad8b.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[UK net migration at lowest level since 1997 as asylum claims also fall]]></title>
+            <description><![CDATA[Net migration figures of 77,000 in the year to the end of June mark the lowest this century outside of the Covid pandemic.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cq36gj12n0l3o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cq36gj12n0l3o#2</guid>
+            <pubDate>Thu, 26 Nov 2026 14:55:16 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc65/live/28a10870-e99f-11f1-b880-15b494ba858d.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Key takeaways from the Timms review into Pip disability benefit]]></title>
+            <description><![CDATA[Disability minister Sir Stephen Timms has published his review of the personal independence payment (Pip), along with recommended changes.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c69w9gw9wx9no?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c69w9gw9wx9no#2</guid>
+            <pubDate>Tue, 24 Nov 2026 13:46:07 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bcc/live/108ab590-e811-11f1-a094-5fdc692f3e33.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[No 10 North will face greater scrutiny as Burnham's 10-year plan looms]]></title>
+            <description><![CDATA[The work of Number 10 North in Manchester has been kept largely away from the headlines since it opened in July.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c6rrg7jx5gdgo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6rrg7jx5gdgo#2</guid>
+            <pubDate>Tue, 24 Nov 2026 00:31:28 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86c8/live/2349edc0-e755-11f1-b407-33329b1ec67a.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[What is the EU-UK youth experience scheme and when will it start?]]></title>
+            <description><![CDATA[The agreement will allow young people between 18 and 31 year-olds to travel, work or study in the EU for up to three years. ]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c6jeqv9nv5eqo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6jeqv9nv5eqo#2</guid>
+            <pubDate>Fri, 04 Dec 2026 16:43:41 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a9af/live/9684ebd0-e4f5-11f1-a8e4-b1e12a49db15.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Henry Zeffman: Burnham's first taste of EU deal-making unlikely to be his last]]></title>
+            <description><![CDATA[The prime minister is learning how tough EU negotiations can be - but it won't deter him from seeking closer ties.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cm4gn092gydwo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm4gn092gydwo#2</guid>
+            <pubDate>Fri, 20 Nov 2026 16:19:08 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/263a/live/6036f4c0-e4f9-11f1-a094-5fdc692f3e33.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Faisal Islam: This cost-cutting UK-EU deal doesn't mean lower prices will follow]]></title>
+            <description><![CDATA[The trade deal is unlikely lower food prices for shoppers, but should boost the economy more than other post-Brexit agreements.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cm1wr029evnqo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm1wr029evnqo#2</guid>
+            <pubDate>Fri, 20 Nov 2026 16:41:52 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd6d/live/fa851d90-e4fe-11f1-a8e4-b1e12a49db15.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[The Brexit debate is back – and there are nerves about what happens next]]></title>
+            <description><![CDATA[Many of the names and arguments that defined the Brexit period are emerging again, as the debate over the UK being part of the EU is back on the agenda.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cwy80x8pe4v3o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwy80x8pe4v3o#2</guid>
+            <pubDate>Thu, 19 Nov 2026 11:48:01 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b26d/live/1a9739c0-e3ff-11f1-99a1-253766e7ad8b.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[The EU that Burnham is eyeing up is very different to the one Britain left ]]></title>
+            <description><![CDATA[Andy Burnham wants "steps" towards a closer EU alignment. But the bloc has changed considerably since the UK left it]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cq4gn3109pzgo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cq4gn3109pzgo#2</guid>
+            <pubDate>Wed, 18 Nov 2026 00:39:06 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0152/live/8197ef80-e282-11f1-99a1-253766e7ad8b.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Faisal Islam: What's in the Brexit reset food deal and are there trade-offs?]]></title>
+            <description><![CDATA[EU minister Hamish Falconer insists Britain would have some influence on policy as part of a new deal.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c6wy4l8nl42wo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6wy4l8nl42wo#2</guid>
+            <pubDate>Mon, 16 Nov 2026 15:40:16 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e49/live/adff9c60-e11c-11f1-a7a2-7bb21fac8f0b.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Chris Mason: Milburn may have gifted Labour MPs a moral argument for welfare reform]]></title>
+            <description><![CDATA[There is hope his Neets report has created a case on benefits which MPs can back, writes political editor Chris Mason.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cj62p66zl6kyo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cj62p66zl6kyo#2</guid>
+            <pubDate>Wed, 18 Nov 2026 06:00:38 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e33/live/288cf840-e31d-11f1-99a1-253766e7ad8b.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Children dropping out of school: What can politicians do about it?]]></title>
+            <description><![CDATA[The government believes around a third of young people who are persistently absent in Years 10 and 11 in England go on to be not in education, employment or training. ]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cje39lx9267vo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cje39lx9267vo#2</guid>
+            <pubDate>Mon, 16 Nov 2026 22:23:41 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a513/live/07f9a470-e278-11f1-99b6-a35a62fa4264.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Burnham's push for closer EU ties causes ripples in his party and others]]></title>
+            <description><![CDATA[Ahead of a week which will focus minds on the UK's relationship with the bloc, the prime minister's stance on Europe is causing MPs to think about their leaders' individual strategy.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cr78251892z7o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cr78251892z7o#2</guid>
+            <pubDate>Thu, 12 Nov 2026 00:30:48 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bade/live/40e5bdc0-de89-11f1-a701-fddedf244c16.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Can Burnham avoid another Labour welfare rebellion?]]></title>
+            <description><![CDATA[Any revolt among MPs is likely to be smaller than the one that badly damaged Keir Starmer's government.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c95y100nrm41o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c95y100nrm41o#2</guid>
+            <pubDate>Thu, 12 Nov 2026 18:21:38 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de16/live/ad3f4d10-dec0-11f1-8fb5-a771a656a227.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Young, Welsh and into politics - but with different views on independence]]></title>
+            <description><![CDATA[A body has been set up to consider the case for Welsh independence as well as more devolved powers.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/ckvgdd9p7171o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ckvgdd9p7171o#2</guid>
+            <pubDate>Fri, 13 Nov 2026 06:25:49 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b21/live/3e1bdfd0-d9dd-11f1-93e1-3b657b665bcf.png"/>
+        </item>
+        <item>
+            <title><![CDATA['Big moment' as net migration now in tens of thousands]]></title>
+            <description><![CDATA["Big moment" as net migration falls to tens of thousands.
+
+BBC political editor Chris Mason explains the significance of migration in the UK falling to 77,000, according to the Office for National Statistics.]]></description>
+            <link>https://www.bbc.co.uk/news/videos/c35y1kqlx28ko?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/c35y1kqlx28ko#3</guid>
+            <pubDate>Fri, 27 Nov 2026 10:28:30 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e045/live/a3e4f220-ea36-11f1-99b6-a35a62fa4264.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Immigration stats are down but will that be the end of the issue?]]></title>
+            <description><![CDATA[Net migration falling to the tens of thousands is a landmark moment in our collective national conversation about immigration, says Chris Mason.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cmvg23ql63ypo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmvg23ql63ypo#3</guid>
+            <pubDate>Fri, 27 Nov 2026 06:12:19 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7d81/live/f49f31c0-ea46-11f1-b220-b9f21129b546.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[EU offers UK fresh deal on 'Made in Europe' scheme]]></title>
+            <description><![CDATA[The draft proposal could see the UK join the scheme without having to increase import taxes on Chinese cars.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c50md8x9gdgro?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c50md8x9gdgro#3</guid>
+            <pubDate>Wed, 25 Nov 2026 16:45:09 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22a9/live/f650dee0-e8d1-11f1-99b6-a35a62fa4264.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Can Burnham turn volume down on EU debate?]]></title>
+            <description><![CDATA[The BBC's Chris Mason analyses what the EU conversation means for Labour and the PM.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c6pw47jyyz5no?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6pw47jyyz5no#3</guid>
+            <pubDate>Tue, 24 Nov 2026 00:45:53 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8856/live/b74ecfe0-e7d2-11f1-99a1-253766e7ad8b.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[What the new UK-EU deal could mean for future post-Brexit relations]]></title>
+            <description><![CDATA[The BBC's political and Europe editors analyse the new agreements between the UK and EU.]]></description>
+            <link>https://www.bbc.co.uk/news/videos/c90k6gl3lyxeo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/c90k6gl3lyxeo#3</guid>
+            <pubDate>Fri, 20 Nov 2026 21:43:22 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff0d/live/4b4a48f0-e52b-11f1-99b6-a35a62fa4264.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[After the Burnham bounce, is this week the government's first wobble?]]></title>
+            <description><![CDATA[After the delay to the decision on Rosebank oil field, some are wondering if Burnham has the appetite for the tough stuff, writes Laura Kuenssberg]]></description>
+            <link>https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o#4</guid>
+            <pubDate>Sat, 05 Dec 2026 13:30:12 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ed1a/live/900c6470-f005-11f1-99b6-a35a62fa4264.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Burnham's No 10 influencer row shows reach matters - but so does scrutiny]]></title>
+            <description><![CDATA[Prime ministers have always chased audiences - but does the backlash over Max Balegde’s video show Burnham’s strategy has gone too far?]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6074pyreg2eo#4</guid>
+            <pubDate>Sat, 28 Nov 2026 16:18:15 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cf95/live/94958660-ea70-11f1-99b6-a35a62fa4264.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA['Move on!' Former PMs pile in with advice for Andy Burnham, but will he listen?]]></title>
+            <description><![CDATA[Theresa May, David Cameron and Tony Blair have weighed in on Burnham's plans on moving closer to the EU, but the prime minister's message itself is not very precise.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cjn5023e6ez4o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cjn5023e6ez4o#4</guid>
+            <pubDate>Sun, 22 Nov 2026 06:01:49 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02d1/live/bf55afa0-e4ea-11f1-99a1-253766e7ad8b.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Neets review won't be for the faint-hearted - and will test Burnham's appetite for a welfare fight]]></title>
+            <description><![CDATA[Milburn is not the first to try and fix the Neets problem - so what’s different this time round, asks Laura Kuenssberg.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cmg46qgkl7r4o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmg46qgkl7r4o#4</guid>
+            <pubDate>Sat, 14 Nov 2026 12:22:43 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51fc/live/6c07bc50-df75-11f1-a701-fddedf244c16.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Between quick wins and big dreams lies Burnham's biggest test]]></title>
+            <description><![CDATA[The prime minister might be dreaming of gold medals in 2040, but he must first navigate the difficult years in between, writes Laura Kuenssberg.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cwq6n09qpy90o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwq6n09qpy90o#4</guid>
+            <pubDate>Sat, 24 Oct 2026 11:03:57 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f09/live/d22fe040-ceed-11f1-b441-2b33b063138f.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Conservatives to Hold Vote on Licence Fee Plans]]></title>
+            <description><![CDATA[The Conservatives and Reform UK have branded the idea an unfair 'poll tax']]></description>
+            <link>https://www.bbc.co.uk/iplayer/episode/l00596xw?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/iplayer/episode/l00596xw#5</guid>
+            <pubDate>Wed, 09 Dec 2026 06:11:59 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/images/ic/240x135/p0ps6xkn.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Reform politician banned from Reddit]]></title>
+            <description><![CDATA[Joe Martin had told women to lose weight and made derogatory remarks about Islam and immigrants. ]]></description>
+            <link>https://www.bbc.co.uk/news/videos/cqdj17mmy8l8o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/cqdj17mmy8l8o#5</guid>
+            <pubDate>Tue, 08 Dec 2026 16:13:55 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff9d/live/1ebb9930-f320-11f1-a094-5fdc692f3e33.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA['Sexualised features' of AI chatbots will be regulated, says Lisa Nandy]]></title>
+            <description><![CDATA[The culture secretary is speaking to MPs in the Commons about a social media ban for under-16s.]]></description>
+            <link>https://www.bbc.co.uk/news/videos/c52e82gx8ww1o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/c52e82gx8ww1o#5</guid>
+            <pubDate>Tue, 08 Dec 2026 14:13:05 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da7e/live/62d521b0-f30f-11f1-99a1-253766e7ad8b.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Social media firms can avoid age ban by removing 'harmful features']]></title>
+            <description><![CDATA[Culture Secretary Lisa Nandy told the BBC that children will be able to access social media if the companies have taken steps to protect them from harmful content, and she added she did not expect under-16s to lose access to YouTube Kids.]]></description>
+            <link>https://www.bbc.co.uk/news/videos/cqgm3pvw1yl1o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/cqgm3pvw1yl1o#5</guid>
+            <pubDate>Tue, 08 Dec 2026 11:20:27 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e95a/live/5fcae330-f2f4-11f1-a094-5fdc692f3e33.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[The Global Story]]></title>
+            <description><![CDATA[What sort of Israel will its longest-serving leader leave behind?]]></description>
+            <link>https://www.bbc.co.uk/sounds/play/w3ct8mjm?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sounds/play/w3ct8mjm#5</guid>
+            <pubDate>Tue, 08 Dec 2026 10:00:00 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/images/ic/240x135/p0ps3hsk.jpg"/>
+        </item>
+    </channel>
+</rss>

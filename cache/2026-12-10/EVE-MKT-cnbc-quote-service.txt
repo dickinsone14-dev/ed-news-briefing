@@ -1,0 +1,13 @@
+URL: https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol
+CNBC quote service, retrieved 10 December 2026 17:56 GMT (symbol, last, change, change %, time of last trade, previous close)
+
+.FTSE 10,877.32 -100.85 -0.92% 2026-12-10T16:35:00+0000 prev 10,978.17
+.SPX 7,090.37 -167.70 -2.31% 2026-12-10T12:55:52-0500 prev 7,258.07
+@LCO.1 (Brent) 89.86 +0.16 +0.18% 2026-12-10T18:45:49+0100 prev 89.70
+GBP= 1.293 -0.0121 -0.9271% prev 1.3051
+@GC.1 (Gold) 3,751.80 -50.00 -1.32% prev 3,801.80
+EURGBP= 0.8345 +0.0004 +0.05% prev 0.8341
+GB10Y-GB 5.1118% +0.0069 prev 5.1049%
+.VIX 24.99 +4.26 +20.55% prev 20.73
+BTC.CM= 47,538.94 -2,330.16 -4.67% prev 49,869.10
+US10Y 4.917% -0.02 prev 4.937%
