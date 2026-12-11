@@ -1,0 +1,13 @@
+URL: https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol
+(CNBC quote service, retrieved 11 December 2026 10:31 GMT; fields: symbol | name | last | change | pct | previous close | last time)
+
+.FTSE | FTSE 100 | last 10,715.90 | chg -161.42 | pct -1.48% | prev 10,877.32 | 2026-12-11T10:16:00.000+0000
+.SPX | S&P 500 Index | last 7,046.57 | chg -211.50 | pct -2.91% | prev 7,046.57 | 2026-12-10
+@LCO.1 | ICE Brent Crude (Feb'27) | last 86.07 | chg -4.11 | pct -4.56% | prev 90.18 | 2026-12-11T11:21:35.000+0100
+GBP= | GBP/USD | last 1.2963 | chg +0.0057 | pct +0.44% | prev 1.2906 | 2026-12-11T05:31:00.000-0500
+@GC.1 | Gold COMEX (Feb'27) | last 3,742.00 | chg -3.80 | pct -0.10% | prev 3,745.80 | 2026-12-11T05:21:29.000-0500
+EURGBP= | Euro/UK Pound Sterling FX Cross Rate | last 0.8353 | chg +0.002 | pct +0.24% | prev 0.8333 | 2026-12-11T05:31:00.000-0500
+GB10Y-GB | British 10 Year Gilt | last 5.0664% | chg -0.0385 | pct -0.7542% | prev 5.1049% | 2026-12-11T10:31:21.000+0000
+.VIX | CBOE Volatility Index | last 26.06 | chg -0.17 | pct -0.65% | prev 26.23 | 2026-12-11T05:31:31.000-0500
+BTC.CM= | Bitcoin/USD Coin Metrics | last 46,772.11 | chg -614.61 | pct -1.30% | prev 47,386.72 | 2026-12-11T05:31:36.000-0500
+US10Y | U.S. 10 Year Treasury | last 4.907% | chg -0.022 | pct -0.4463% | prev 4.929% | 2026-12-11T05:31:24.000-0500
