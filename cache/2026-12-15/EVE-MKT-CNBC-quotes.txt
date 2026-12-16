@@ -1,0 +1,13 @@
+URL: https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol
+(CNBC quote service, retrieved 15 December 2026 about 18:11 GMT)
+
+.FTSE | FTSE 100 | 10,604.86 | -152.85 | -1.42% | 10,757.71 | 2026-12-15T16:35:00.000+0000 | REG_MKT
+.SPX | S&P 500 Index | 6,956.55 | -28.03 | -0.40% | 6,984.58 | 2026-12-15T13:11:01.000-0500 | REG_MKT
+@LCO.1 | ICE Brent Crude (Feb'27) | 83.15 | -1.63 | -1.92% | 84.78 | 2026-12-15T19:01:00.000+0100 | REG_MKT
+GBP= | GBP/USD | 1.2861 | +0.0015 | +0.12% | 1.2846 | 2026-12-15T13:11:00.000-0500 | REG_MKT
+@GC.1 | Gold COMEX (Feb'27) | 3,741.90 | +52.30 | +1.42% | 3,689.60 | 2026-12-15T13:00:57.000-0500 | REG_MKT
+EURGBP= | Euro/UK Pound Sterling FX Cross Rate | 0.8376 | +0.0017 | +0.20% | 0.8359 | 2026-12-15T13:11:00.000-0500 | REG_MKT
+GB10Y-GB | British 10 Year Gilt | 4.9729% | -0.0009 | -0.0181% | 4.9738% | 2026-12-15T17:23:08.000+0000 | REG_MKT
+.VIX | CBOE Volatility Index | 24.54 | -0.07 | -0.28% | 24.61 | 2026-12-15T13:11:01.000-0500 | REG_MKT
+BTC.CM= | Bitcoin/USD Coin Metrics | 45,516.40 | -1,029.29 | -2.21% | 46,545.69 | 2026-12-15T13:11:01.000-0500 | REG_MKT
+US10Y | U.S. 10 Year Treasury | 4.839% | -0.02 | -0.4116% | 4.859% | 2026-12-15T13:10:49.000-0500 | REG_MKT

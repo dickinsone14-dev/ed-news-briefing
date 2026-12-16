@@ -1,0 +1,322 @@
+URL: https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates
+The Guardian, 15 December 2026
+
+No 10 says ‘only one aggressor in this situation’ as head of the armed forces says ‘we are seeking the defeat of Russia in Ukraine’
+
+Close dialogue1/11Next imagePrevious imageToggle captionSkip to key eventsPrint subscriptionsdocument.addEventListener('DOMContentLoaded', function () {
+
+					/** The checkbox input element used to toggle the navigation menu. */
+					const navInputCheckbox = document.getElementById('header-nav-input-checkbox');
+
+					/** The veggie burger button element used to open/close the menu. */
+					const veggieBurger = document.getElementById('header-veggie-burger');
+
+					/** List of menu items that should be selectable when the menu is open. */
+					const expandedMenuClickableTags = document.querySelectorAll(
+						'.selectableMenuItem',
+					);
+
+					/** The root element of the expanded menu. */
+					const expandedMenu = document.getElementById('header-expanded-menu-root');
+
+					/** The label for the first column in the menu, assumed to be "News".*/
+					const firstColLabel = document.getElementById('News-button');
+
+					/** The link element in the second list item under news links. */
+					const firstColLink = document.querySelector(
+						'#newsLinks > li:nth-of-type(2) > a',
+					);
+
+					/**
+					 * Focuses on the first navigation element depending on whether the first column label is visible.
+					 *
+					 * If the first column label is not visible, the function focuses on the first link element.
+					 * Otherwise, it focuses on the first column label.
+					 */
+					const focusOnFirstNavElement = () => {
+						if (window.getComputedStyle(firstColLabel).display === 'none') {
+							firstColLink.focus();
+						} else {
+							firstColLabel.focus();
+						}
+					};
+
+					/**
+					 * Updates ARIA attributes and tabindex values based on whether the menu is open or closed.
+					 */
+					const updateAttributesForMenu = (isOpen) => {
+						firstColLabel.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+						veggieBurger.setAttribute(
+							'data-link-name',
+							isOpen
+								? 'header : veggie-burger : hide'
+								: 'header : veggie-burger : show',
+						);
+						expandedMenuClickableTags.forEach((tag) => {
+							tag.setAttribute('tabindex', isOpen ? '0' : '-1');
+						});
+					};
+
+					/** Toggles the navigation menu by simulating a click on the checkbox. */
+					const toggleMainMenu = () => {
+						if (navInputCheckbox) {
+							navInputCheckbox.click();
+						}
+					};
+
+					/**
+					 * Handles keydown events to toggle the menu when the Enter or Space key is pressed.
+					 */
+					const keydownToggleMainMenu = (e) => {
+						if (e.key === 'Enter' || e.key === ' ') {
+							e.preventDefault();
+							toggleMainMenu();
+						}
+					};
+					/**
+					 * Handles click events to manage the state of the navigation menu.
+					 *
+					 * - Toggles the menu open/close state when the menu button (veggieBurger) is clicked.
+					 */
+						const handleMenuClick = (e) => {
+							const menuButtonClicked = navInputCheckbox === e.target;
+							const clickInsideMenu = expandedMenu.contains(e.target);
+							const menuIsOpen = navInputCheckbox.checked
+							if (menuButtonClicked && !menuIsOpen) {
+						    document.body.classList.toggle('nav-is-open')
+
+							firstColLabel.setAttribute('aria-expanded', 'false')
+                            veggieBurger.setAttribute('data-link-name','header : veggie-burger : show')
+                            expandedMenuClickableTags.forEach(function($selectableElement){
+                                $selectableElement.setAttribute('tabindex','-1')
+                            })
+                          } else if (menuButtonClicked && menuIsOpen) {
+						    document.body.classList.toggle('nav-is-open')
+							firstColLabel.setAttribute('aria-expanded', 'true')
+                            veggieBurger.setAttribute('data-link-name','header : veggie-burger : hide')
+                            expandedMenuClickableTags.forEach(function($selectableElement){
+                                $selectableElement.setAttribute('tabindex','0')
+                            })
+                            focusOnFirstNavElement()
+							}
+						};
+
+					/** Adds event listeners to manage the navigation menu. */
+					if (navInputCheckbox) {
+						navInputCheckbox.addEventListener('click', handleMenuClick);
+						veggieBurger.addEventListener('keydown', keydownToggleMainMenu);
+						document.addEventListener('keydown', (e) => {
+							if (e.key === 'Escape' && navInputCheckbox.checked) {
+								toggleMainMenu();
+								veggieBurger.focus();
+							}
+						});
+					/**
+					 * Handles mouse down events to manage the state of the navigation menu.
+					 *
+					 * - Closes the menu if the click occurs outside both the menu button and the expanded menu.
+					 */
+					document.addEventListener('mousedown', function(e){
+						if(navInputCheckbox.checked && !expandedMenu.contains(e.target) && !veggieBurger.contains(e.target)){
+						toggleMainMenu()
+							}
+						});
+					}
+				});EurEurope editionUK editionUS editionAustralia editionInternational editionThe Guardian - Back to homeThe GuardianNewsOpinionSportCultureLifestyleShow moreHide expanded menudocument.addEventListener('DOMContentLoaded', function(){
+                        var columnInput = document.getElementById('News-button');
+
+						if (!columnInput) return; // Sticky nav replaces the nav so element no longer exists for users in test.
+
+						columnInput.addEventListener('keydown', function(e){
+                            // keyCode: 13 => Enter key | keyCode: 32 => Space key
+                            if (e.keyCode === 13 || e.keyCode === 32) {
+                                e.preventDefault()
+                                document.getElementById('News-checkbox-input').click();
+                            }
+                        })
+                    })NewsView all NewsWorld newsUK newsClimate crisisUkraineEnvironmentScienceGlobal developmentFootballTechBusinessObituariesdocument.addEventListener('DOMContentLoaded', function(){
+                        var columnInput = document.getElementById('Opinion-button');
+
+						if (!columnInput) return; // Sticky nav replaces the nav so element no longer exists for users in test.
+
+						columnInput.addEventListener('keydown', function(e){
+                            // keyCode: 13 => Enter key | keyCode: 32 => Space key
+                            if (e.keyCode === 13 || e.keyCode === 32) {
+                                e.preventDefault()
+                                document.getElementById('Opinion-checkbox-input').click();
+                            }
+                        })
+                    })OpinionView all OpinionThe Guardian viewColumnistsCartoonsOpinion videosLettersdocument.addEventListener('DOMContentLoaded', function(){
+                        var columnInput = document.getElementById('Sport-button');
+
+						if (!columnInput) return; // Sticky nav replaces the nav so element no longer exists for users in test.
+
+						columnInput.addEventListener('keydown', function(e){
+                            // keyCode: 13 => Enter key | keyCode: 32 => Space key
+                            if (e.keyCode === 13 || e.keyCode === 32) {
+                                e.preventDefault()
+                                document.getElementById('Sport-checkbox-input').click();
+                            }
+                        })
+                    })SportView all SportFootballCricketRugby unionTennisCyclingF1GolfUS sportsdocument.addEventListener('DOMContentLoaded', function(){
+                        var columnInput = document.getElementById('Culture-button');
+
+						if (!columnInput) return; // Sticky nav replaces the nav so element no longer exists for users in test.
+
+						columnInput.addEventListener('keydown', function(e){
+                            // keyCode: 13 => Enter key | keyCode: 32 => Space key
+                            if (e.keyCode === 13 || e.keyCode === 32) {
+                                e.preventDefault()
+                                document.getElementById('Culture-checkbox-input').click();
+                            }
+                        })
+                    })CultureView all CultureBooksMusicTV & radioArt & designFilmGamesClassicalStagedocument.addEventListener('DOMContentLoaded', function(){
+                        var columnInput = document.getElementById('Lifestyle-button');
+
+						if (!columnInput) return; // Sticky nav replaces the nav so element no longer exists for users in test.
+
+						columnInput.addEventListener('keydown', function(e){
+                            // keyCode: 13 => Enter key | keyCode: 32 => Space key
+                            if (e.keyCode === 13 || e.keyCode === 32) {
+                                e.preventDefault()
+                                document.getElementById('Lifestyle-checkbox-input').click();
+                            }
+                        })
+                    })LifestyleView all LifestyleFashionFoodRecipesLove & sexHealth & fitnessHome & gardenWomenMenFamilyTravelMoneySearch input google-search SearchSupport usPrint subscriptionsHolidaysDigital ArchiveGuardian LicensingLive eventsAbout UsThe Guardian appVideoPodcastsPicturesNewslettersToday's paperInside the GuardianGuardian WeeklyCrosswordsPuzzles & gamesCorrectionsTipsSearch input google-search SearchHolidaysDigital ArchiveGuardian LicensingLive eventsAbout UsWorldEuropeUS newsAmericasAsiaAustraliaMiddle EastAfricaInequalityGlobal developmentPolitics live with Andrew SparrowPoliticsNo 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – politics liveNo 10 says ‘only one aggressor in this situation’ as head of the armed forces says ‘we are seeking the defeat of Russia in Ukraine’
+
+Key events31m agoEarly evening summary1h agoStreeting says he does not want Ukraine to become 'party political football'2h agoWes Streeting says his 'heart sank' when Boris Johnson shattered UK political unity over Ukraine with his attack on PM2h agoArmed forces chief says he broadly accepts parliamentary report saying military has been depleted too much2h agoScottish government describes Westminnster proposals to water down electric vehicles targets as 'wholly unacceptable'2h agoBurnham still has confidence in UK ambassador to Washington, says No 10, as leak inquiry launched4h agoUK ambassador told Burnham Trump's 'friendship' with Putin obstacle to progress in Ukraine, leaked memo reveals5h agoUK is seeking defeat of Russia in Ukraine, and policy has not changed, armed forces chief Richard Knighton tells MPs5h agoNo 10 rejects Trump's 'it takes two to tango' claim Ukraine is partly to blame for its war with Russia not ending5h agoNo 10 says Burnham not being 'specific' when he spoke about dangerous AI event being just weeks or months away6h agoNo 10 insists UK remains in favour of Ukraine joining Nato, and rejects claims that Burnham has changed Russia policy6h agoFive key charts from Louise Casey's interim report on adult social care7h agoChinese premier being invited to Balmoral during visit to UK in January, Burnham reveals at meeting with Xi Jinping7h agoGoogle DeepMind chief urges No 10 to expand use of AI in UK defence7h agoHow Boris Johnson told Putin himself, shortly before invastion of Ukraine, that Nato was not threat to Russia8h agoBadenoch says Burnham's Russia comment sounded like 'walking back of strategy'8h agoAI minister declines to explain what Burnham meant when he said 'dangerous' AI event could happen within weeks9h agoInterim report from Louise Casey's commission on social care published9h agoBurnham rejects Boris Johnson's claim he made 'catastrophic U-turn' by saying UK not seeking 'strategic defeat of Russia' Andy Burnham attends the G20 in Miami on Monday Photograph: Simon Dawson/No 10 Downing StreetView image in fullscreenAndy Burnham attends the G20 in Miami on Monday Photograph: Simon Dawson/No 10 Downing StreetAndrew SparrowTue 15 Dec 2026 19.10 CETFirst published on Tue 15 Dec 2026 10.21 CETShareFrom 5h ago14.41 CETNo 10 rejects Trump's 'it takes two to tango' claim Ukraine is partly to blame for its war with Russia not endingAt the G20 last night, Donald Trump made it clear that he believes Ukraine is in part to blame for the continuation of its war with Russia. Asked to respond to what Andy Burnham said at the summit earlier about how only Vladimir Putin could end the war, Trump replied:
+
+double quotation markIt takes two to tango. You know, you have to get President Zelenskyy also. It takes two people to end that war, not one.
+
+At the lobby briefing, asked if Burnham agreed, the No 10 spokesperson replied:
+
+double quotation markThere are two sides to every war. But I would point out that there is only one aggressor in this situation … It is very clear that there’s only one aggressor and we call on Russia to withdraw its forces.
+
+Key events31m agoEarly evening summary1h agoStreeting says he does not want Ukraine to become 'party political football'2h agoWes Streeting says his 'heart sank' when Boris Johnson shattered UK political unity over Ukraine with his attack on PM2h agoArmed forces chief says he broadly accepts parliamentary report saying military has been depleted too much2h agoScottish government describes Westminnster proposals to water down electric vehicles targets as 'wholly unacceptable'2h agoBurnham still has confidence in UK ambassador to Washington, says No 10, as leak inquiry launched4h agoUK ambassador told Burnham Trump's 'friendship' with Putin obstacle to progress in Ukraine, leaked memo reveals5h agoUK is seeking defeat of Russia in Ukraine, and policy has not changed, armed forces chief Richard Knighton tells MPs5h agoNo 10 rejects Trump's 'it takes two to tango' claim Ukraine is partly to blame for its war with Russia not ending5h agoNo 10 says Burnham not being 'specific' when he spoke about dangerous AI event being just weeks or months away6h agoNo 10 insists UK remains in favour of Ukraine joining Nato, and rejects claims that Burnham has changed Russia policy6h agoFive key charts from Louise Casey's interim report on adult social care7h agoChinese premier being invited to Balmoral during visit to UK in January, Burnham reveals at meeting with Xi Jinping7h agoGoogle DeepMind chief urges No 10 to expand use of AI in UK defence7h agoHow Boris Johnson told Putin himself, shortly before invastion of Ukraine, that Nato was not threat to Russia8h agoBadenoch says Burnham's Russia comment sounded like 'walking back of strategy'8h agoAI minister declines to explain what Burnham meant when he said 'dangerous' AI event could happen within weeks9h agoInterim report from Louise Casey's commission on social care published9h agoBurnham rejects Boris Johnson's claim he made 'catastrophic U-turn' by saying UK not seeking 'strategic defeat of Russia'31m ago19.10 CETEarly evening summary 
+ Downing Street has launched a furious defence of Andy Burnham’s decision to say the UK was not seeking “strategic defeat” of Russia, criticising Boris Johnson for suggesting it was a weakening of the UK’s position.
+
+The UK’s ambassador to the US, Christian Turner, expressed concern over Donald Trump’s “friendship” with Vladimir Putin, and cautioned he would be “more angry bird than lame duck” after the midterms, in a private memo to Andy Burnham.
+
+Andy Burnham’s plans to cut the UK’s electric vehicle targets have been left in the balance after the Scottish government decided to oppose them, putting Downing Street on a collision course with Holyrood.
+
+Treating vulnerable children in care as co-conspirators of grooming gangs rather than victims has contributed to an “epidemic of child abuse and exploitation”, their lawyers have said.
+
+The BBC will have to make even more cuts as part of Andy Burnham’s “cost of living” funding plan for the corporation, the broadcaster’s chair has signalled.
+
+For a full list of all the stories covered on the blog today, do scroll through the list of key event headlines near the top of the blog.
+
+View image in fullscreenAndy Burnham with other leaders at the G20 plenary in Miami today. Photograph: Leszek Szymański/EPAShare39m ago19.03 CETSeveral readers have been asking why Boris Johnson’s Ukraine comments are getting so much coverage. One person put this in an email:
+
+double quotation markI really don’t understand how a guy like BJ gets so much column inch as he rants about UK policy re Russia v Ukraine.
+
+double quotation markWhilst the context of previous governments policy on Russia is welcome, I do question why Johnson’s remarks are being given an airing at all.
+
+Johnson’s attempt to portray Burnham as an apologist stems from his own narcissist need to see his name in print and the bigger the lie, the more attention it gathers.
+
+In response, I would make several points.
+
+First, we don’t actually cover Boris Johnson very much at all these days. You can find all the Guardian stories with a Boris Johnson tag here. Some months there are only one or two. The rightwing papers that admire his politics give him more coverage, but even in those pages he is not a frequent presence. He still has a column in the Daily Mail, but the industry consensus is that it has been a bit of a flop.
+
+But on some issues, his views are worth reporting, and Ukraine was a good example. He is a former PM, and a former foreign secretary, so he has a level of experience that means he ought to be able to provide an informed view. More importantly, in Conservative circles he is still an influencer. Just look at how Ben Wallace and Kemi Badenoch came out today echoing his argument. Like it or not, justified or otherwise, the fraying of the cross-party consensus over Ukraine is something worth reporting.
+
+Some readers take the view that we should not report the views of politicians talking rubbish. That would be fine if everyone else were happy to ignore them too. But that never really was the case, and it certainly doesn’t apply in the era of social media. As Britain has discovered in recent years, bad arguments can have consequences when articulated by politicians who are skilled at swaying public opinion.
+
+We don’t just cover what political figures say when we think they are sensible and right. Often it is more interesting when they’re wrong. That creates an obligation to explain why. In relation to Johnson, there has been plenty of that today. His intervention, and the fact that it has had a lot of media attentions, has led to ministers (eg, see 5.09pm and 5.22pm) and experts (eg, see 10.08am and 3.44pm) explaining the situation in more detail than you may have read before.
+
+1h ago18.22 CETStreeting says he does not want Ukraine to become 'party political football'Here are more quotes from Wes Streeting’s interview on Radio 4’s PM programme about Boris Johnson’s intervention on Russia and Ukraine. (See 9.21am.)
+
+On why Andy Burnham said the UK was not seeking “the strategic defeat of Ukraine”
+
+double quotation markThe term strategic defeat is about the failure of the Russian state and the collapse of the Russian state. That’s what is meant by strategic defeat. And it has been the consistent British government position that Russia has as much right as any other country to live in peace and security. And we should never cease to emphasize that Russia has nothing to fear from our vision, which threatens and marginalizes no one.
+
+Those weren’t my words, by the way. Those were the words of Boris Johnson to the Munich Security Conference in 2022. So if Boris has had a change of heart, fair enough, that’s up to him.
+
+I would just say plainly to Conservatives listening that I have praised Boris Johnson’s leadership on Ukraine. It’s about the only thing I have praised of his premiership … I don’t want to see. our support for Ukraine, or indeed wider defence and security issues, reduced to a party political football.
+
+On how the message was aimed at the Russian people
+
+double quotation markThe audience here is the Russian people. And the objective is to counter Russian propaganda …
+
+What Putin wants to say to his own people and to capitals around the world is that Nato is the aggressor, that the UK is the aggressor, and that we seek the strategic defeat of Russia and the collapse of the Russian state.
+
+And it’s really important that we distinguish between our unequivocal and unwavering support for Ukraine and our determination that Ukraine’s sovereignty and freedom should be respected, and wanting to see the collapse of Russia.
+
+We don’t have a quarrel with the Russian people. We have no real quarrel with Russia. In fact, all we are asking President Putin to do is to end the war and keep his imperial ambitions in check.
+
+1h ago18.14 CETView image in fullscreenDonald Trump speaking to Andy Burnham at the G20 summit in Miami today. Photograph: Oli Scarff/Pool AFP/APShare2h ago18.09 CETWes Streeting says his 'heart sank' when Boris Johnson shattered UK political unity over Ukraine with his attack on PMJessica ElgotJessica Elgot is the Guardian’s deputy political editor, covering the G20 in Miami.
+
+Downing Street has launched a furious defence of Andy Burnham’s decision to say the UK was not seeking “strategic defeat” of Russia, criticising the former prime minister Boris Johnson for suggesting it was a weakening of the UK’s position.
+
+Andy Burnham insisted he took a firm line against Russia’s invasion of Ukraine during the G20 summit and said Johnson was not correct to interpret it as a softening of language.
+
+Wes Streeting, the defence secretary, told Radio 4’s PM programme his “heart sank” when he saw the comments from Johnson. Streeting explained:
+
+double quotation markI think that UK unity on Ukraine has been something that I felt personally proud of as a citizen, let alone as a politician.
+
+The fact is that the language that Boris Johnson and Conservatives, who should know better, have jumped on is what the head of MI6, the chief of defence staff, the supreme allied commander Europe from NATO have all said, which is we do not seek the strategic defeat of Russia.
+
+Speaking to reporters in Miami, Burnham said he had been reflecting “long-established British government policy under all prime ministers, right back to the start of this illegal invasion”. He said:
+
+double quotation markI was the first person to raise Russia’s illegal invasion of Ukraine in the room. I took a firm line in calling it out and I am proud to have done that.
+
+Burnham’s spokesman insisted during a briefing in Miami that there had not been a recent shift in language. But the phrase appeared to be at odds with language used by David Cameron as foreign secretary, who said in 2022 that “a Europe in which Ukraine recovers its territory and Putin suffers a strategic defeat is a far, far safer Europe.”
+
+View image in fullscreenAndy Burnham at the G20 this afternoon. Photograph: Anna Moneymaker/Getty ImagesShare2h ago17.56 CETArmed forces chief says he broadly accepts parliamentary report saying military has been depleted too muchAir Chief Marshal Sir Richard Knighton, the chief of the defence staff, was asked about the report from the All-Party Parliamentary Group on Rearmament that was published yesterday when he gave evidence to the Commons defence committee this morning. The report says the UK won’t be ready to fight a war within 1,000 days – even though this is the readiness target set by Wes Streeting, the defence secretary.
+
+In response to a question from Mike Martin, the Lib Dem MP who sits on the committee and who chairs the APPG on Rearmament, Knighton said that he did not accept the line used in the title of the report (“War in 1,000 Days? We will not be ready?”). “Our armed forces are always ready,” he said.
+
+But he said he accepted the overall premise of the report.
+
+double quotation markThe basic premise of the report – which is that we’ve got a set of armed forces that needs to be improved and developed over the next few years to continue to deter and to enhance its ability to contribute to Nato and to, ultimately, hopefully deter, and if necessary fight and win against, Russia – then we agree.
+
+But Knighton said he was also worried about the UK talking down its abilities.
+
+double quotation markIf we talk ourselves down, and we don’t talk about the amazing capability and strength we have, we undermine our credibility and deterrence.
+
+At another point in the hearing, in response to a question from Lincoln Jopp, a Tory member of the committee and a vice chair of the committee, Knighton quibbled with other claims in the report. He said:
+
+double quotation markYou talked about Typhoon – 55 out of 111 are available any one particular day. Forgive me if I get a bit technical, but we’ll have at any one time a quarter of our fleet in deep maintenance. There will then be a number that will be unserviceable on a particular morning when you might lose them. It’s not unusual that that is the case on a day to day operation.
+
+But if we were called to mobilise them, then that’s what we would do. Similar with some of our ships.
+
+So we just have to be slightly conscious of the way in which the data is collected on any particular day.
+
+But the broader point that you’re making, which is the armed forces is smaller, the Air Force is smaller, than it has been in my entire service, is entirely right.
+
+View image in fullscreenAir Chief Marshal Sir Richard Knighton Photograph: Commons TVShare2h ago17.45 CETScottish government describes Westminnster proposals to water down electric vehicles targets as 'wholly unacceptable'Severin CarrellSeverin Carrell is the Guardian’s Scotland editor.
+
+Stephen Flynn, the Scottish government’s secretary for economy, tourism and transport, has described UK government proposals to water down electric vehicle targets (see 1.53pm) as “wholly unacceptable”.
+
+double quotation markThe UK government’s watering down of the ZEV [zero emissions vehicle] mandate, and blatant disregard of the four nations policy, is wholly unacceptable. Any changes to the mandate require agreement from all four of the UK’s governments and parliaments and is dependent on devolved legislation.
+
+The consultation was an opportunity to consider evidence and strengthen the transition to cleaner vehicles. Instead, the UK government plans to reduce headline targets to 53%, despite this not being consulted upon or proposed by any of the respondents. That is not a credible basis for such a fundamental change in policy.
+
+Scottish ministers are unequivocal: we will not support any attempt to weaken the mandate at the expense of consumers, industry or our climate ambitions. The UK government must respect the devolved settlement, honour the four nations approach and maintain the ambition needed to deliver the transition to electric vehicles.
+
+2h ago17.39 CETBurnham still has confidence in UK ambassador to Washington, says No 10, as leak inquiry launchedNo 10 has said that Andy Burnham retains confidence in Sir Christian Turner, the ambassador to the US, whose private advice to the PM about dealing with Donald Trump has been leaked. (See 3pm.)
+
+It has also confirmed that there will be a leak inquiry into the story.
+
+In a briefing with reporters at the G20 in Florida, the PM’s spokesperson said:
+
+double quotation markThe prime minister is focused on working constructively with President Trump to address the shared challenges we face together. We take leaks incredibly seriously. I can confirm a leak inquiry is under way.
+
+Asked if Burnham agreed with Turner that Trump’s friendship with Vladimir Putin was an obstacle to progress in Ukraine, the spokesperson said:
+
+double quotation markThat’s for the president to talk to, not for me. The prime minister has been clear that President Putin’s role in all of this is a simple one. He is the aggressor. He could roll back his tanks tomorrow, if he so chose, and he could bring this conflict to an end.
+
+Asked if Turner still had the confidence of the PM, the spokesperson said: “Yes.”
+
+3h ago17.06 CETThe White House is unlikely to erupt over the advice to the PM given by the ambassador to Washington (see 3pm), according to a source who has been speaking to Beth Rigby from Sky News. Rigby says:
+
+double quotation markWhat will be the fate of Christian Turner following the leak of his private memo to the PM? One government source tells me they think “US will understand that this is private advice from an ambassador, and ambassadors always write in colourful language because their job is to give a good political snapshot”
+
+3h ago16.44 CETFor a more detailed explanation of the alternative meanings of “strategic defeat” in relation to Russia, particularly as viewed by the Kremlin, do read this thread on Bluesky by Ruth Deyermond, a Russian foreign policy expert at King’s College, London. Here is her conclusion.
+
+double quotation markPutin, of course, appears to see these two forms of strategic defeat as the same thing, because for him personally, they may well be: since he’s effectively bet his presidency on victory, defeat in Ukraine may mean the end of his tenure in the Kremlin.
+
+double quotation markBut it’s essential that the UK, is clear about the difference, and pursues policies that reflect it. Clear communication is also essential – which is why using an ambiguous term like “the strategic defeat of Russia” isn’t a good idea, particularly in such high profile settings.
+
+double quotation markFinal point: the attempt to exploit this poor choice of words for domestic political advantage isn’t surprising but it’s deeply unhelpful. The UK has maintained cross-party support for Ukraine, backed by strong public support, for nearly 5 years.
+
+double quotation markThe current govt is as firm an ally of Ukraine as the ones before it. Pretending otherwise does no-one except Putin any favours.
