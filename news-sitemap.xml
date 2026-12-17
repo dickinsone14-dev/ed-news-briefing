@@ -2,6 +2,127 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-17-morning/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T11:08:00+01:00</news:publication_date>
+      <news:title>Morning Briefing — Thursday 17 December 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-17-morning/zelensky-calls-trump-peace-claim-nonsense/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T11:08:00+01:00</news:publication_date>
+      <news:title>Zelensky calls Trump’s claim he does not want peace “nonsense”</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-17-morning/israeli-artillery-kills-four-un-peacekeepers-syria/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T11:08:00+01:00</news:publication_date>
+      <news:title>Israeli artillery fire kills four UN peacekeepers in southern Syria</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-17-morning/india-eu-sign-free-trade-agreement/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T11:08:00+01:00</news:publication_date>
+      <news:title>India and the EU sign free trade agreement in Brussels</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-17-morning/trump-vetoes-epstein-files-bill/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T11:08:00+01:00</news:publication_date>
+      <news:title>Trump vetoes Epstein files bill minutes before deadline</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-17-morning/canada-spy-chief-links-iran-synagogue-shootings/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T11:08:00+01:00</news:publication_date>
+      <news:title>Canada’s spy chief links Iran to synagogue and consulate shootings</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-17-morning/burnham-publishes-ten-year-plan/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T11:08:00+01:00</news:publication_date>
+      <news:title>Burnham to publish 10-year plan with fare caps and council homes</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-17-morning/bank-of-england-rate-decision-knife-edge/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T11:08:00+01:00</news:publication_date>
+      <news:title>Bank of England rate decision on a knife-edge</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-17-morning/nandy-sets-out-150-pound-bbc-household-licence/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T11:08:00+01:00</news:publication_date>
+      <news:title>Nandy sets out £150 BBC licence for every household</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-17-morning/poundland-saved-last-minute-rescue-deal/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T11:08:00+01:00</news:publication_date>
+      <news:title>Poundland saved from break-up in last-minute rescue deal</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-17-morning/blair-putin-files-firm-basis-doing-business/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T11:08:00+01:00</news:publication_date>
+      <news:title>Files show Blair sought “firm basis for doing business” with Putin</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thedailybrief.co.uk/briefings/2026-12-15-evening/</loc>
     <news:news>
       <news:publication>
@@ -120,127 +241,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T19:02:00+01:00</news:publication_date>
       <news:title>Pay growth fails to outstrip prices for first time in three years</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-12-14-evening/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:58:00+01:00</news:publication_date>
-      <news:title>Evening Briefing — Monday 14 December 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-12-14-evening/putin-tells-g20-ukraine-not-invasion/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:58:00+01:00</news:publication_date>
-      <news:title>Putin tells G20 the war in Ukraine is “not an invasion”</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-12-14-evening/russia-confirms-three-holiday-ceasefires-ukraine/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:58:00+01:00</news:publication_date>
-      <news:title>Russia confirms three holiday ceasefires in Ukraine</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-12-14-evening/serbia-mourns-14-dead-explosives-plant-blasts/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:58:00+01:00</news:publication_date>
-      <news:title>Serbia mourns 14 dead as blasts continue at explosives plant</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-12-14-evening/opec-chief-dismisses-iea-oil-surplus-forecast/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:58:00+01:00</news:publication_date>
-      <news:title>OPEC chief dismisses IEA forecast of an oil surplus</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-12-14-evening/trump-tells-g20-get-iran-done/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:58:00+01:00</news:publication_date>
-      <news:title>Trump tells G20 he wants to “get Iran done”</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-12-14-evening/minister-confirms-fsb-attacked-british-energy-target/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:58:00+01:00</news:publication_date>
-      <news:title>Minister confirms Russia’s FSB attacked British energy target in June</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-12-14-evening/burnham-no-scenario-britain-ditches-pound/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:58:00+01:00</news:publication_date>
-      <news:title>Burnham: “no scenario” in which Britain ditches the pound</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-12-14-evening/grooming-gangs-abuse-still-happening-inquiry-chair/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:58:00+01:00</news:publication_date>
-      <news:title>Grooming gangs abuse “still happening now”, inquiry chair warns</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-12-14-evening/forces-chief-warns-russia-hybrid-attacks-europe/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:58:00+01:00</news:publication_date>
-      <news:title>Forces chief warns Russia will step up hybrid attacks on Europe</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-12-14-evening/badenoch-something-hidden-burnham-manchester-city/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:58:00+01:00</news:publication_date>
-      <news:title>Badenoch claims “something being hidden” over Burnham’s Manchester City meetings</news:title>
     </news:news>
   </url>
 </urlset>
