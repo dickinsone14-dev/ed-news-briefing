@@ -2,6 +2,127 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-17-evening/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T21:35:00+01:00</news:publication_date>
+      <news:title>Evening Briefing — Thursday 17 December 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-17-evening/oil-jumps-iran-escalates-tanker-attacks/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T21:35:00+01:00</news:publication_date>
+      <news:title>Oil jumps as Iran escalates attacks on Gulf tankers</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-17-evening/congress-overrides-trump-epstein-veto/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T21:35:00+01:00</news:publication_date>
+      <news:title>Congress overrides Trump’s veto of Epstein files bill</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-17-evening/ecb-raises-rates-third-time-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T21:35:00+01:00</news:publication_date>
+      <news:title>European Central Bank raises rates for third time this year</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-17-evening/eu-fines-tiktok-record-addictive-design/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T21:35:00+01:00</news:publication_date>
+      <news:title>EU fines TikTok a record €1.91bn over “addictive design”</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-17-evening/philippine-senate-removes-sara-duterte/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T21:35:00+01:00</news:publication_date>
+      <news:title>Philippine Senate removes Vice-President Sara Duterte from office</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-17-evening/burnham-pledges-replace-lords-elected-senate/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T21:35:00+01:00</news:publication_date>
+      <news:title>Burnham pledges to replace the Lords with an elected senate</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-17-evening/bank-of-england-holds-rates-five-four/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T21:35:00+01:00</news:publication_date>
+      <news:title>Bank of England holds rates at 4% on a 5–4 vote</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-17-evening/economists-question-ten-year-plan-funding/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T21:35:00+01:00</news:publication_date>
+      <news:title>Economists question how the 10-year plan will be funded</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-17-evening/failing-water-companies-public-ownership/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T21:35:00+01:00</news:publication_date>
+      <news:title>Failing water companies to be taken into public ownership</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-17-evening/iranian-agents-jailed-london-surveillance-plot/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T21:35:00+01:00</news:publication_date>
+      <news:title>Two men jailed for spying for Iran’s Revolutionary Guard</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thedailybrief.co.uk/briefings/2026-12-17-morning/</loc>
     <news:news>
       <news:publication>
@@ -120,127 +241,6 @@
       </news:publication>
       <news:publication_date>2026-12-17T11:08:00+01:00</news:publication_date>
       <news:title>Files show Blair sought “firm basis for doing business” with Putin</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-12-15-evening/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:02:00+01:00</news:publication_date>
-      <news:title>Evening Briefing — Tuesday 15 December 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-12-15-evening/russia-ukraine-largest-prisoner-exchange-war/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:02:00+01:00</news:publication_date>
-      <news:title>Russia and Ukraine begin the largest prisoner exchange of the war</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-12-15-evening/trump-xi-meet-trade-truce-nears-expiry/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:02:00+01:00</news:publication_date>
-      <news:title>Trump and Xi meet as trade truce nears expiry</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-12-15-evening/trump-turkey-f35-purchase-all-set/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:02:00+01:00</news:publication_date>
-      <news:title>Trump says Turkey’s F-35 purchase is “all set to go”</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-12-15-evening/eu-israel-signal-reset-kallas-jerusalem/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:02:00+01:00</news:publication_date>
-      <news:title>EU and Israel signal a reset as Kallas visits Jerusalem</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-12-15-evening/us-signs-interim-trade-deals-india-vietnam/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:02:00+01:00</news:publication_date>
-      <news:title>United States signs interim trade deals with India and Vietnam</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-12-15-evening/burnham-insists-russia-policy-unchanged/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:02:00+01:00</news:publication_date>
-      <news:title>Burnham insists Russia policy unchanged after “strategic defeat” row</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-12-15-evening/no10-leak-inquiry-ambassador-trump-memo/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:02:00+01:00</news:publication_date>
-      <news:title>No 10 opens leak inquiry over ambassador’s Trump memo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-12-15-evening/fca-abandons-car-finance-compensation-scheme/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:02:00+01:00</news:publication_date>
-      <news:title>Regulator abandons car finance compensation scheme</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-12-15-evening/casey-review-social-care-radical-rethink/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:02:00+01:00</news:publication_date>
-      <news:title>Casey review says social care needs a radical rethink</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-12-15-evening/pay-growth-fails-outstrip-prices/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:02:00+01:00</news:publication_date>
-      <news:title>Pay growth fails to outstrip prices for first time in three years</news:title>
     </news:news>
   </url>
 </urlset>
