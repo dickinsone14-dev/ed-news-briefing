@@ -2,6 +2,127 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-18-evening/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T14:35:00+01:00</news:publication_date>
+      <news:title>Evening Briefing — Friday 18 December 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-18-evening/congress-overrides-trump-epstein-veto/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T14:35:00+01:00</news:publication_date>
+      <news:title>Congress overrides Trump’s Epstein veto; president says “nothing to hide”</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-18-evening/us-calls-china-taiwan-readout-inaccurate/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T14:35:00+01:00</news:publication_date>
+      <news:title>Washington calls Beijing’s account of Trump’s Taiwan remarks “inaccurate”</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-18-evening/putin-pledges-new-nuclear-capable-weapons/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T14:35:00+01:00</news:publication_date>
+      <news:title>Putin pledges new nuclear-capable missiles, submarines and bombers</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-18-evening/egypt-to-train-new-gaza-police-force/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T14:35:00+01:00</news:publication_date>
+      <news:title>Egypt to train new Gaza police force under Board of Peace deal</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-18-evening/us-congress-bans-chinese-cars-until-2042/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T14:35:00+01:00</news:publication_date>
+      <news:title>US Congress votes to ban Chinese cars until at least 2042</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-18-evening/burnham-consensual-path-replace-lords-senate/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T14:35:00+01:00</news:publication_date>
+      <news:title>Burnham says “consensual” path exists to replace Lords with senate</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-18-evening/retail-sales-rise-november-beating-forecasts/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T14:35:00+01:00</news:publication_date>
+      <news:title>Retail sales rise 0.3% in November, beating forecasts</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-18-evening/mahmood-deportation-plan-totally-different-rwanda/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T14:35:00+01:00</news:publication_date>
+      <news:title>Mahmood says deportation plan “totally different” from Rwanda scheme</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-18-evening/six-councils-blocked-extraordinary-council-tax-rises/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T14:35:00+01:00</news:publication_date>
+      <news:title>Six councils blocked from council tax rises of up to 150%</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-18-evening/britain-hit-100-cyber-attacks-a-week/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T14:35:00+01:00</news:publication_date>
+      <news:title>Britain hit by more than 100 personal-data cyber-attacks a week</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thedailybrief.co.uk/briefings/2026-12-17-evening/</loc>
     <news:news>
       <news:publication>
