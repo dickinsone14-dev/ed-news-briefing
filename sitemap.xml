@@ -3,7 +3,7 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
     <loc>https://thedailybrief.co.uk/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -23372,13 +23372,37 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-18-evening/afghan-men-jailed-train-attack-deportation-pledged/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://thedailybrief.co.uk/briefings/2026-12-18-evening/britain-hit-100-cyber-attacks-a-week/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-18-evening/burnham-britain-cannot-be-museum-state-lords/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://thedailybrief.co.uk/briefings/2026-12-18-evening/burnham-consensual-path-replace-lords-senate/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-18-evening/burnham-lead-narrows-final-ipsos-poll/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-18-evening/canada-spy-chief-toronto-shootings-iranian-hallmarks/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -23396,13 +23420,43 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-18-evening/home-office-tested-age-check-ai-immigration-images/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://thedailybrief.co.uk/briefings/2026-12-18-evening/mahmood-deportation-plan-totally-different-rwanda/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-18-evening/migrants-die-dinghy-hits-rocks-lampedusa/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-18-evening/miliband-urges-diplomacy-tehran-no-serious-talks/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-18-evening/netanyahu-calls-tel-aviv-rally-after-violence/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://thedailybrief.co.uk/briefings/2026-12-18-evening/putin-pledges-new-nuclear-capable-weapons/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-18-evening/reeves-urges-ministers-get-on-with-leeds-tram/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -23415,6 +23469,12 @@
   </url>
   <url>
     <loc>https://thedailybrief.co.uk/briefings/2026-12-18-evening/six-councils-blocked-extraordinary-council-tax-rises/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-18-evening/ukrainian-drones-hit-crimea-rail-bridge/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>

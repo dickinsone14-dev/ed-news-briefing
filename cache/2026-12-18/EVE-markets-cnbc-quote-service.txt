@@ -1,0 +1,13 @@
+URL: https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol
+CNBC quote service, retrieved 18 December 2026 at 23:50 GMT
+
+{"symbol": ".FTSE", "last": "10,684.84", "change": "+88.59", "change_pct": "+0.84%", "last_time": "2026-12-18T16:35:00.000+0000", "previous_day_closing": "10,596.25"}
+{"symbol": ".SPX", "last": "7,301.33", "change": "+104.73", "change_pct": "+1.46%", "last_time": "2026-12-18T16:40:32.000-0500", "previous_day_closing": "7,196.60"}
+{"symbol": "@LCO.1", "last": "90.60", "change": "+0.94", "change_pct": "+1.05%", "last_time": "2026-12-19T00:00:00.000+0100", "previous_day_closing": "89.66"}
+{"symbol": "GBP=", "last": "1.2771", "change": "-0.0015", "change_pct": "-0.1175%", "last_time": "2026-12-18T16:59:00.000-0500", "previous_day_closing": "1.2771"}
+{"symbol": "@GC.1", "last": "3,675.10", "change": "-59.50", "change_pct": "-1.59%", "last_time": "2026-12-18T18:00:33.000-0500", "previous_day_closing": "3,734.60"}
+{"symbol": "EURGBP=", "last": "0.835", "change": "-0.0032", "change_pct": "-0.3832%", "last_time": "2026-12-18T16:59:00.000-0500", "previous_day_closing": "0.835"}
+{"symbol": "GB10Y-GB", "last": "5.0165%", "change": "+0.0077", "change_pct": "+0.1537%", "last_time": "2026-12-18T17:15:01.000+0000", "previous_day_closing": "5.0088%"}
+{"symbol": ".VIX", "last": "17.39", "change": "-2.99", "change_pct": "-14.67%", "last_time": "2026-12-18T16:15:01.000-0500", "previous_day_closing": "20.38"}
+{"symbol": "BTC.CM=", "last": "45,757.20", "change": "-289.84", "change_pct": "-0.63%", "last_time": "2026-12-18T18:50:01.000-0500", "previous_day_closing": "46,047.04"}
+{"symbol": "US10Y", "last": "4.985%", "change": "+0.014", "change_pct": "+0.2816%", "last_time": "2026-12-18T17:05:00.000-0500", "previous_day_closing": "4.971%"}
