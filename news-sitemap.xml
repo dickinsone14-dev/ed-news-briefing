@@ -2,6 +2,127 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-19-morning/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T08:53:00+01:00</news:publication_date>
+      <news:title>Morning Briefing — Saturday 19 December 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-19-morning/un-caretaker-leader-security-council-deadlock/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T08:53:00+01:00</news:publication_date>
+      <news:title>UN to name caretaker leader after Security Council deadlock</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-19-morning/trump-threatens-withdraw-troops-south-korea/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T08:53:00+01:00</news:publication_date>
+      <news:title>Trump threatens to withdraw troops from South Korea over trade deficit</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-19-morning/zelensky-holiday-truces-chance-lasting-ceasefire/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T08:53:00+01:00</news:publication_date>
+      <news:title>Zelensky says holiday truces offer chance of a lasting ceasefire</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-19-morning/japan-approves-record-defence-spending-plan/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T08:53:00+01:00</news:publication_date>
+      <news:title>Japan approves record defence plan and names China its greatest challenge</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-19-morning/un-peacekeepers-lebanon-phased-withdrawal/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T08:53:00+01:00</news:publication_date>
+      <news:title>Security Council agrees phased withdrawal of Lebanon peacekeepers</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-19-morning/conviction-data-nationality-published-legal-challenge/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T08:53:00+01:00</news:publication_date>
+      <news:title>Ministers publish conviction data by nationality after legal challenge</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-19-morning/chagos-islands-fresh-talks-new-year/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T08:53:00+01:00</news:publication_date>
+      <news:title>Fresh Chagos Islands talks set for the new year</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-19-morning/rail-fare-cap-passengers-welcome-question-cost/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T08:53:00+01:00</news:publication_date>
+      <news:title>Passengers welcome rail fare cap but question who will pay</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-19-morning/grooming-gangs-inquiry-whistleblower-rotherham-evidence/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T08:53:00+01:00</news:publication_date>
+      <news:title>Rotherham whistleblower tells grooming inquiry of threats to children</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-19-morning/us-congress-members-press-border-poll-criteria/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T08:53:00+01:00</news:publication_date>
+      <news:title>US Congress members press ministers on Irish border poll criteria</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thedailybrief.co.uk/briefings/2026-12-18-evening/</loc>
     <news:news>
       <news:publication>
@@ -362,127 +483,6 @@
       </news:publication>
       <news:publication_date>2026-12-17T21:35:00+01:00</news:publication_date>
       <news:title>Two men jailed for spying for Iran’s Revolutionary Guard</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-12-17-morning/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T11:08:00+01:00</news:publication_date>
-      <news:title>Morning Briefing — Thursday 17 December 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-12-17-morning/zelensky-calls-trump-peace-claim-nonsense/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T11:08:00+01:00</news:publication_date>
-      <news:title>Zelensky calls Trump’s claim he does not want peace “nonsense”</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-12-17-morning/israeli-artillery-kills-four-un-peacekeepers-syria/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T11:08:00+01:00</news:publication_date>
-      <news:title>Israeli artillery fire kills four UN peacekeepers in southern Syria</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-12-17-morning/india-eu-sign-free-trade-agreement/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T11:08:00+01:00</news:publication_date>
-      <news:title>India and the EU sign free trade agreement in Brussels</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-12-17-morning/trump-vetoes-epstein-files-bill/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T11:08:00+01:00</news:publication_date>
-      <news:title>Trump vetoes Epstein files bill minutes before deadline</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-12-17-morning/canada-spy-chief-links-iran-synagogue-shootings/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T11:08:00+01:00</news:publication_date>
-      <news:title>Canada’s spy chief links Iran to synagogue and consulate shootings</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-12-17-morning/burnham-publishes-ten-year-plan/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T11:08:00+01:00</news:publication_date>
-      <news:title>Burnham to publish 10-year plan with fare caps and council homes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-12-17-morning/bank-of-england-rate-decision-knife-edge/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T11:08:00+01:00</news:publication_date>
-      <news:title>Bank of England rate decision on a knife-edge</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-12-17-morning/nandy-sets-out-150-pound-bbc-household-licence/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T11:08:00+01:00</news:publication_date>
-      <news:title>Nandy sets out £150 BBC licence for every household</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-12-17-morning/poundland-saved-last-minute-rescue-deal/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T11:08:00+01:00</news:publication_date>
-      <news:title>Poundland saved from break-up in last-minute rescue deal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://thedailybrief.co.uk/briefings/2026-12-17-morning/blair-putin-files-firm-basis-doing-business/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Daily Brief</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T11:08:00+01:00</news:publication_date>
-      <news:title>Files show Blair sought “firm basis for doing business” with Putin</news:title>
     </news:news>
   </url>
 </urlset>
