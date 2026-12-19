@@ -2,6 +2,127 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-19-evening/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:37:00+01:00</news:publication_date>
+      <news:title>Evening Briefing — Saturday 19 December 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-19-evening/romania-blames-russia-cargo-ship-attacks/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:37:00+01:00</news:publication_date>
+      <news:title>Romania blames Russia for drone attacks on three cargo ships</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-19-evening/iran-guards-target-ship-to-ship-oil-transfers/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:37:00+01:00</news:publication_date>
+      <news:title>Iran’s Guards vow to target ship-to-ship oil transfers in Hormuz</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-19-evening/ukraine-identifies-suspect-kyiv-car-bomb/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:37:00+01:00</news:publication_date>
+      <news:title>Ukraine identifies suspect in car bomb that killed general</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-19-evening/france-deploys-70000-police-cost-of-living-protests/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:37:00+01:00</news:publication_date>
+      <news:title>France deploys 70,000 police for cost-of-living protests</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-19-evening/us-advances-arms-sales-israel-democrat-objections/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:37:00+01:00</news:publication_date>
+      <news:title>Washington advances arms sales to Israel over Democrats’ objections</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-19-evening/cooper-denies-palace-rift-lords-abolition/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:37:00+01:00</news:publication_date>
+      <news:title>Cooper denies rift with Palace over plan to abolish Lords</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-19-evening/nandy-world-cup-business-class-flights-cost/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:37:00+01:00</news:publication_date>
+      <news:title>Nandy’s one-day World Cup trip cost taxpayers £25,500</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-19-evening/strabane-letter-bomb-intended-police-station/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:37:00+01:00</news:publication_date>
+      <news:title>Strabane letter bomb was meant for police station, PSNI says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-19-evening/cambridge-chancellor-lord-smith-steps-back/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:37:00+01:00</news:publication_date>
+      <news:title>Cambridge chancellor Lord Smith steps back and denies misconduct</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://thedailybrief.co.uk/briefings/2026-12-19-evening/nhs-trial-home-detox-alcohol-dependence/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Daily Brief</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T19:37:00+01:00</news:publication_date>
+      <news:title>NHS to trial home detox scheme for dependent drinkers</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://thedailybrief.co.uk/briefings/2026-12-19-morning/</loc>
     <news:news>
       <news:publication>
